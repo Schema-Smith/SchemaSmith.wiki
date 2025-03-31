@@ -1,5 +1,5 @@
 
-From the `Test Product` [TestTable](https://github.com/pwhitehead68/MSSQLUpdater/blob/main/TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
+From the `Test Product` [TestTable](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
 ```json
 {
 	"Schema": "[dbo]",
