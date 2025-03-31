@@ -1,4 +1,4 @@
-Based on the [Test Product](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Product.json)
+Based on the [Test Product](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct)
 
 ```
 ├── Product.json
