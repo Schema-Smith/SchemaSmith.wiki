@@ -1,1 +1,0 @@
-![SchemaSmith company logo](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/SchemaSmithLogoLight-Small.jpg)
