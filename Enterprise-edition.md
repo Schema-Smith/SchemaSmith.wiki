@@ -7,7 +7,7 @@
 ||Custom property support|
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
-||Query tokens|
+||[Query tokens](#query-tokens)|
 ||File tokens|
 ||Customizable Product and Template Script folders|
 ||Secondary Server Support|
