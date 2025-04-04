@@ -20,10 +20,10 @@ An example from the [Test Product](https://github.com/Schema-Smith/SchemaSmithyF
 }
 ```
 
-#### Properties:
-* `Name` This is used for tracking whether a [migration script](Migration-script.md) has been run or not and also which product owns a given table.
+### Properties defined
+* `Name` This is used for tracking whether [[Migration Scripts]] has been run or not and also which product owns a given table.
 * `ValidationScript` This prevents a user from accidentally applying a product against the wrong server.  It can be any sql that defines what makes up your product as long as the result is a scalar true or false value (BIT).
-* `TemplateOrder` A [template](Template.md) is a metadata representation of a database.  With this property you define the order of processing. Any template not named in this list will be ignored by the tool.
+* `TemplateOrder` Defines the order of [[Template]] processing. Any [[Template]] not named in this list will be ignored by the tool.
 * `ScriptTokens` You can define as many script tokens as you require.  A script token allows you to variablize concepts and defer defining them until runtime.  Script tokens are processed within any script defined in the `product.json` file.  In the example above, you can see the MainDB script token is being used in the ValidationScript to find the database named `TestMain`.  
 
 The real power of products come into play when you have multiple code bases targeting the same databases.  You can define multiple products and divide the ownership of objects just as you do with any other application code.
