@@ -1,7 +1,8 @@
+### What is a product?
 
-A `product` is the entry point for describing if the server you are targeting is valid to apply against, as well as the order in which `templates` should be updated.
+A `product` is the entry point for describing if the server you are targeting is valid to apply against.  It also allows you to define the order in which [[Templates]] should be updated.
 
-An example from the [Test Product](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Product.json)
+An example from the [Test Product](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Product.json)
 ```json
 {
     "Name": "TestProduct",
