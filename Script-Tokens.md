@@ -18,3 +18,5 @@ You could refer to the ReleaseVersion in your [[template]] definition to insert 
   "VersionStampScript": "INSERT ProductVersions(Product, Version) VALUES( '{{ProductName}}', '{{ReleaseVersion}}')"
 }
 ```
+
+The [[enterprise edition]] of SchemaQuench expands on this concept and adds several powerful features.
