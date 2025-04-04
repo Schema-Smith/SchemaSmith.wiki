@@ -1,3 +1,20 @@
 ### What is a script token?
 
-A script token is a key/value pair where the key can be referenced surrounded with `{{` `}}` pairs and the value will be substituted in its location.  Script tokens are defined in the [[product.json|product]] and can be used within it and any [[template.json|template]] definition.
+A script token is a key/value pair where the key can be referenced surrounded with `{{` `}}` pairs and the value will be substituted in its location.  Script tokens allow you to variablize concepts and defer defining them until runtime.  They are defined in the [[product.json|product]] in the `ScriptTokens` key and can be used within it and any [[template.json|template]] definition.  There is one that is defined for you automatically, `ProductName` and it is set to whatever name you give your product in the product json. 
+
+If you were to define the following token in your product json
+```json
+{
+    "ScriptTokens": {
+        "ReleaseVersion": "1.0.0"
+    }
+}
+```
+
+You could refer to the ReleaseVersion in your [[template]] definition to insert the current version of your software into some key value table.
+
+```json
+{
+  "VersionStampScript": "INSERT ProductVersions(Product, Version) VALUES( '{{ProductName}}', '{{ReleaseVersion}}')"
+}
+```
