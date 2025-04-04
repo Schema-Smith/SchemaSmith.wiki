@@ -1,8 +1,10 @@
-A metadata representation of a database.  Conceptually, in object oriented terms, a template is a class and a database is an instance.  A template defines what a database should "look like".
+### What is a template?
+
+A template is a metadata representation of a database.  Conceptually, in object oriented terms, a template is a class and a database is an instance.  A template defines what a database should "look like".
 
 The `Test Product` has multiple templates defined:
 
-[the main template](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Templates/Main/Template.json)
+[the main template](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Templates/Main/Template.json)
 
 ```json
 {
@@ -12,7 +14,7 @@ The `Test Product` has multiple templates defined:
 }
 ```
 
-and [the secondary template](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Templates/Secondary/Template.json)
+[the secondary template](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Templates/Secondary/Template.json)
 
 ```json
 {
@@ -22,7 +24,7 @@ and [the secondary template](https://github.com/Schema-Smith/SchemaQuenchFree/bl
 }
 ```
 
-#### Properties:
+### Properties
 * `Name` The name of the template is referenced by the `TemplateOrder` in the [product.json](What-is-a-product%3F.md).
 * `DatabaseIdentificationScript` A result set containing the names of every database that is of `this type`.
 * `VersionStampScript` This script is run last when updating a database of `this type`.  Whatever is in this script block will be executed as a non query (ie, like an insert/update script).
