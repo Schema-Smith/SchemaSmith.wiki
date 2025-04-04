@@ -1,3 +1,7 @@
+### Opinionated file structure
+
+SchemaQuenchFree has a convention over configuration approach not unlike a Ruby on Rails or Chef project.
+
 Based on the [Test Product](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct)
 
 ```
