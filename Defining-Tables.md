@@ -1,6 +1,6 @@
 Tables are defined via JSON files in an intuitive metadata format.
  
-### Sample from the [Test Product TestTable](TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
+### Sample from the [Test Product TestTable](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
 ```json
 {
 	"Schema": "[dbo]",
