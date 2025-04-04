@@ -1,6 +1,6 @@
 ### What is a product?
 
-A `product` is the entry point for describing if the server you are targeting is valid to apply against.  It also allows you to define the order in which [[Templates]] should be updated.
+A `product` is the entry point for describing if the server you are targeting is valid to apply against.  It also allows you to define the order in which each [[Template]] should be updated.
 
 An example from the [Test Product](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Product.json)
 ```json
