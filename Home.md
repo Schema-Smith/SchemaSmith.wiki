@@ -11,4 +11,4 @@ Keeping the metadata under source control also gives you the ability to easily s
 
 ### More that just a database migration
 
-SchemaQuench allows you to define your product domain, describing in code whatever logic you may have about how to navigate your environment.  This method allows you to colocate products within the same server(s) but at the same time, clearly define ownership.  If your domain requires multiple sql servers (parent/child, pub/sub, etc) that can be defined and enforced via code.  Doing so takes away the burden of walking each environment and having to write custom logic to connect to every server making up an environment.
+SchemaQuench allows you to define your product domain, describing in code whatever logic you may have about how to navigate your environment.  This method allows you to colocate products within the same server or database but at the same time, clearly define ownership.  Doing so takes away the burden of walking each environment and having to write custom logic to discover every database making up an environment.
