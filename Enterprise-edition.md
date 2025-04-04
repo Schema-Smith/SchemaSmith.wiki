@@ -25,8 +25,27 @@ If a template defines multiple databases, each of those updates occur in a threa
 The free version supports script token declaration within the product definition and use within the sql scripting keys of the product.json and template.json files.  
 
 The enterprise edition allows you to:
-* define script tokens in templates
-* reference any script token within any sql script.  When the scripts are processed, any token found will be substituted at runtime.
+* Define script tokens in templates.
+* Reference any script token within any sql script.  
 
 > [!IMPORTANT]
 > If a token is defined in both the product and template, location closest to the script wins.  In other words, if there is script token being used with a stored procedure, the template token would be used.  If the token were being used with in the product validation script, the product one would be used.
+
+### Query tokens
+
+Query tokens can be defined like regular script tokens within either the product or template definition.  They have a special prefix `<*Query*>` in the value of the token to denote this type.  The first column from the resultset of the query is collected and each row will become a line in the string that is replaced.  For the following example:
+
+```json
+{
+    "ScriptTokens": {
+        "DatabaseList": "<*Query*>SELECT [Name] FROM master.dbo.sysdatabases WHERE [Name] IN ('master', 'tempdb') ORDER BY [Name]"
+    }
+}
+```
+
+the value that would be in the key `DatabaseList` would be
+
+```plaintext
+master
+tempdb
+```
