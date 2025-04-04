@@ -1,6 +1,6 @@
 Tables are defined via JSON files in an intuitive metadata format.
  
-From the `Test Product` [TestTable](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
+### Sample from the `Test Product` [TestTable](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
 ```json
 {
 	"Schema": "[dbo]",
@@ -91,7 +91,7 @@ From the `Test Product` [TestTable](https://github.com/Schema-Smith/SchemaQuench
 }
 ```
 
-#### Supported concepts:
+### Supported concepts:
 * Schema
 * Table compression
 * All column data types
