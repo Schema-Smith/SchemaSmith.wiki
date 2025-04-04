@@ -5,7 +5,7 @@
 |SchemaQuench||
 ||Schema files for json validation|
 ||Custom property support|
-||Threaded database updates|
+||[Threaded database updates](#threaded-database-updates)|
 ||Script tokens supported in all scripts|
 ||Query tokens|
 ||File tokens|
@@ -15,3 +15,7 @@
 ||Hooks for custom table drop/restore processes|
 |SchemaHammer||
 ||UI for maintaining, refactoring and applying metadata in development|
+
+### Threaded database updates
+
+If a template defines multiple databases, each of those updates occur in a thread.  This is defined in the configuration file in the option `MaxThreads`, the default is 10.
