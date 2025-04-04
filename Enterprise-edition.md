@@ -19,3 +19,5 @@
 ### Threaded database updates
 
 If a template defines multiple databases, each of those updates occur in a thread.  This is defined in the configuration file in the option `MaxThreads`, the default is 10.
+
+### Script tokens
