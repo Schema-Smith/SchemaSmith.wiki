@@ -28,5 +28,6 @@ An example from the [Test Product](https://github.com/Schema-Smith/SchemaSmithyF
 | ValidationScript | This prevents a user from accidentally applying a product against the wrong server.  It can be any sql that defines what makes up your product as long as the result is a scalar true or false value (BIT). |
 | TemplateOrder | Defines the order of [[Template]] processing. Any [[Template]] not named in this list will be ignored by the tool. |
 | ScriptTokens | You can define as many script tokens as you require.  A script token allows you to variablize concepts and defer defining them until runtime.  Script tokens are processed within any script defined in the `product.json` file.  In the example above, you can see the MainDB script token is being used in the ValidationScript to find the database named `TestMain`. | 
+| DropUnknownIndexes | Defaults to false. Any indexes not defined on a table are not dropped unless they have to be because of a structure change requiring it. |
 
 The real power of products come into play when you have multiple code bases targeting the same databases.  You can define multiple products and divide the ownership of objects just as you do with any other application code.
