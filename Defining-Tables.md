@@ -1,4 +1,5 @@
-
+Tables are defined via JSON files in an intuitive metadata format.
+ 
 From the `Test Product` [TestTable](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct/Templates/Main/Tables/dbo.TestTable.json)
 ```json
 {
