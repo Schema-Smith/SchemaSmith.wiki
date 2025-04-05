@@ -81,6 +81,19 @@ Because products and templates have different scopes in the quench process (prod
 |         | QuenchSlot | One of `Before` or `After`.  This allows for before and after product scripting. |
 | Template | | |
 |          | FolderPath | The relative path from the template json file where this particular folder can be found. |
-|          | QuenchSlot | One of `Before`, `Objects`, `AfterTablesObjects` or `After`.  `Before` and `After` are similar to the product level letting you configure things at the start and end of the database quench.  `Objects` are the slot for common sql objects like `functions`, `views` or `stored procedures`.  `AfterTablesObjects` are done just after quenching tables and just before the `After` slot.  Both of the object slots retry applying objects until all dependency order issues are resolved or the same error(s) remain and no more progress can be made. |
+|          | QuenchSlot | One of `Before`, `Objects`, `AfterTablesObjects` or `After`.  `Before` and `After` are similar to the product level letting you configure things at the start and end of the database quench.  `Objects` are the slot for common sql objects like `functions`, `views` or `stored procedures`.  `AfterTablesObjects` are done just after quenching tables and just before the `After` slot. A common use case for this slot would be for applying `Triggers`. Both of the object slots retry applying objects until all dependency order issues are resolved or the same error(s) remain and no more progress can be made. |
+
+A sample product script folder setting may be something like this added to your `product.json`:
+```json
+{
+    "ScriptFolders": [
+        { "FolderPath" : "Before", "QuenchSlot" : "Before" },
+        { "FolderPath" : "Jobs", "QuenchSlot" : "After", "ServerToQuench" : "Both" },
+        { "FolderPath" : "After", "QuenchSlot" : "After" }
+    ],
+}
+```
+> [!TIP]
+> The `Before Product` and `After Product` are defaulting the `ServerToQuench` to `Primary` taking unnecessary clutter out of the json and calling out `Jobs` as having something more atypical in its setup.
 
  
