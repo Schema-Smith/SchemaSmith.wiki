@@ -8,7 +8,7 @@
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
 ||[Query tokens](#query-tokens)|
-||[File tokens]](#file-tokens)|
+||[File tokens](#file-tokens)|
 ||Customizable Product and Template Script folders|
 ||Secondary Server Support|
 ||Support for index only templates|
@@ -53,3 +53,18 @@ tempdb
 ```
 
 ### File tokens
+
+File tokens are similar to query tokens except that instead of query, a file is loaded into the value.  There are two types of file tokens, file and binary.  File has the prefix `<*File*>` and binary has `<*BinaryFile*>` in the value of the token to denote its type.  
+
+For the following example:
+
+```json
+{
+    "ScriptTokens": {
+        "MyTableData": "<*File*>Tables/dbo.MyTable.data",
+        "CLRFunction": "<*BinaryFile*>Files/CLR.dll"
+    }
+}
+```
+
+You could have json file content loaded in to the MyTableData token so that in a later script you could insert it into a table.  Likewise for binary content, you can have a file loaded so you could register an assembly or insert an image into a table.
