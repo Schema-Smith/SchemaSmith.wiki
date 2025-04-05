@@ -19,7 +19,7 @@
 
 ### Additional appSettings.json settings
 
-In addition to what is documented in [[appSettings.json]] there are a few additional options for the [[Enterprise edition]].
+In addition to what is documented in [[appSettings.json]] there are a few additional options in the Enterprise edition.
 
 | Setting | Value |
 | :--- | :--- |
