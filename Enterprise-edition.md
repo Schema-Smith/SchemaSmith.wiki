@@ -4,7 +4,7 @@
 | - | - |
 |SchemaQuench||
 ||[Additional appSettings.json settings](#additional-appSettingsjson-settings)|
-||[Json validation of schema files](#Json-validation-of-schema-files)|
+||[Json validation of schema files](#json-validation-of-schema-files)|
 ||Custom property support|
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
@@ -27,6 +27,8 @@ In addition to what is documented in [[appSettings.json]] there are a few additi
 | MaxThreads | Defaults to 10 (max of 20 allowed).  The number of [threaded updates](#threaded-database-updates) that happen simultaneously for each template being quenched. |
 
 ### Json validation of schema files
+
+In the root of your product, if there is a folder named `.json-schemas` with a file in it named `tables.schema` it will be loaded and validated against.  `SchemaHammer` uses this file to enforce what properties are required to be set and what UI elements to show for certain  columns (ie, a date-picker for date columns).
 
 ### Threaded database updates
 
