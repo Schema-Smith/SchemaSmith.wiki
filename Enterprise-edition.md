@@ -87,13 +87,28 @@ A sample product script folder setting may be something like this added to your 
 ```json
 {
     "ScriptFolders": [
-        { "FolderPath" : "Before", "QuenchSlot" : "Before" },
+        { "FolderPath" : "Before Product", "QuenchSlot" : "Before" },
         { "FolderPath" : "Jobs", "QuenchSlot" : "After", "ServerToQuench" : "Both" },
-        { "FolderPath" : "After", "QuenchSlot" : "After" }
+        { "FolderPath" : "After Product", "QuenchSlot" : "After" }
     ],
 }
 ```
 > [!TIP]
 > The `Before Product` and `After Product` are defaulting the `ServerToQuench` to `Primary` taking unnecessary clutter out of the json and calling out `Jobs` as having something more atypical in its setup.
 
- 
+A sample template script folder setup may be something like this added to your 'template.json':
+```json
+        { "FolderPath" : "MigrationScripts/Before", "QuenchSlot" : "Before" },
+        { "FolderPath" : "Schemas", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "DataTypes", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "FullTextCatalogs", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "FullTextStopLists", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "Functions", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "Views", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "Procedures", "QuenchSlot" : "Objects" },
+        { "FolderPath" : "Triggers", "QuenchSlot" : "AfterTablesObjects" },
+        { "FolderPath" : "MigrationScripts/After", "QuenchSlot" : "After" }
+    ]
+```
+> [!IMPORTANT]
+> The order the folders are declared is the order they will be processed within their respective slots.  In other words, if in the example above you moved `Schemas` above `MigrationScripts/Before`, the order processed would still be `MigrationScripts/Before`, `Schemas`, `DataTypes`...
