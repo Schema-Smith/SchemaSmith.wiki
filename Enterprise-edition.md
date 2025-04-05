@@ -11,7 +11,7 @@
 ||[File tokens](#file-tokens)|
 ||[Customizable Product and Template script folders](#customizable-product-and-template-script-folders)|
 ||[Secondary Server Support](#secondary-server-support)|
-||Support for index only templates|
+||Support for [index only table quenches](#index-only-table-quenches)|
 ||Hooks for custom table drop/restore processes|
 |SchemaHammer||
 ||UI for maintaining, refactoring and applying metadata in development|
@@ -98,6 +98,7 @@ A sample product script folder setting may be something like this added to your 
 
 A sample template script folder setup may be something like this added to your `template.json`:
 ```json
+    "ScriptFolders": [
         { "FolderPath" : "MigrationScripts/Before", "QuenchSlot" : "Before" },
         { "FolderPath" : "Schemas", "QuenchSlot" : "Objects" },
         { "FolderPath" : "DataTypes", "QuenchSlot" : "Objects" },
@@ -121,3 +122,32 @@ Schema Quench supports clustered sql server installations.  There are at least t
 * Jobs
 
 Secondary servers can be defined in the [[appSettings.json|Enterprise Edition appSettings.json]] and configured for use in [Product Script Folders](#customizable-product-and-template-script-folders)
+
+### Index Only Table Quenches
+
+This option is for supporting products that use transactional replication and need to have different indexes in the replica than in the publisher.  For this use case, you can define your tables with just the `schema`, `name` and `indexes` properties.
+
+This option can be defined in the `template.json` like:
+```json
+{
+    "IndexOnlyTableQuenches": true  
+}
+```
+The default is false.
+
+A table using this would be defined like:
+```json
+{
+    "Schema": "[dbo]",
+    "Name": "[MyTable]",
+    "Indexes": [
+        {
+            "Name": "[MyClusteredIndex]",
+            "Clustered": true,
+            "IndexColumns": "[ID]"
+        }
+    ]
+}
+```
+When this table is quenched, only the indexes will be maintained and the table structure is being maintained through the article setup or some other means.
+
