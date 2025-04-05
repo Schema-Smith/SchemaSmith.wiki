@@ -4,7 +4,7 @@
 | - | - |
 |SchemaQuench||
 ||[Additional appSettings.json settings](#additional-appSettingsjson-settings)|
-||Schema files for json validation|
+||[Json validation of schema files](#Json validation of schema files)|
 ||Custom property support|
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
@@ -25,6 +25,8 @@ In addition to what is documented in [[appSettings.json]] there are a few additi
 | :--- | :--- |
 | Target:SecondaryServers | The secondary server(s) to quench.  The login information must be identical to the primary.  Secondary servers are for supporting the other, non-primary servers in a clustered setup. Can be a list if there are multiple servers setup in the cluster. |
 | MaxThreads | Defaults to 10 (max of 20 allowed).  The number of [threaded updates](#threaded-database-updates) that happen simultaneously for each template being quenched. |
+
+### Json validation of schema files
 
 ### Threaded database updates
 
