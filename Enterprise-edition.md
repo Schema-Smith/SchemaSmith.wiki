@@ -78,7 +78,9 @@ Because products and templates have different scopes in the quench process (prod
 | Product | | |
 |         | FolderPath | The relative path from the product json file where this particular folder can be found. | 
 |         | ServerToQuench | One of `Primary` `Secondary` or `Both`.  Default is `Primary`.  This property allows support for clustered installations.  Some actions, like creating logins, need to occur on both the primary and secondary servers.  Other actions, like function creation, only need to occur on the primary since it will be synchronized.  The configuration for the primary and secondary servers is setup in the [[appSettings.json]] file. |
-|         | QuenchSlot ||
-|         | ||
+|         | QuenchSlot | One of `Before` or `After`.  This allows for before and after product scripting. |
+| Template | | |
+|          | FolderPath | The relative path from the template json file where this particular folder can be found. |
+|          | QuenchSlot | One of `Before`, `Objects`, `AfterTablesObjects` or `After`.  `Before` and `After` are similar to the product level letting you configure things at the start and end of the database quench.  `Objects` are the slot for common sql objects like `functions`, `views` or `stored procedures`.  `AfterTablesObjects` are done just after quenching tables and just before the `After` slot.  Both of the object slots retry applying objects until all dependency order issues are resolved or the same error(s) remain and no more progress can be made. |
 
  
