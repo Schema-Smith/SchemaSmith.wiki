@@ -156,3 +156,5 @@ When this table is quenched, only the indexes will be maintained and the table s
 When SchemaQuench detects that a table should be dropped, ie it was once defined in the product but has been removed, it looks to see if there is a stored procedure named `[SchemaSmith].[CustomTableDrop]`.  If there is such a procedure, it calls it passing the `schema` and `name` of the table as the first and second parameters respectively and skips actually dropping the table.  
 
 Similarly, near the beginning of the quench process, an attempt is made to restore tables that had been custom dropped previously.  This hook expects a stored procedure named `[SchemaSmith].[CustomTableRestore]` passing the same `schema` and `name` parameters.  
+
+These hooks allow you to time delay dropping tables or to perform some custom backup procedure or whatever else your process may require.  
