@@ -9,7 +9,7 @@
 ||[Script tokens](#script-tokens) supported in all scripts|
 ||[Query tokens](#query-tokens)|
 ||[File tokens](#file-tokens)|
-||Customizable Product and Template Script folders|
+||[Customizable Product and Template script folders](#customizable-product-and-template-script-folders)|
 ||Secondary Server Support|
 ||Support for index only templates|
 ||Hooks for custom table drop/restore processes|
@@ -68,3 +68,5 @@ For the following example:
 ```
 
 You could have json file content loaded in to the MyTableData token so that in a later script you could insert it into a table.  Likewise for binary content, you can have a file loaded so you could register an assembly or insert an image into a table.
+
+### Customizable Product and Template script folders
