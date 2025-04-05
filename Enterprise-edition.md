@@ -3,7 +3,7 @@
 |Tool|Feature|
 | - | - |
 |SchemaQuench||
-||[Additional appSettings.json settings](Additional-appSettings.json-settings)|
+||[Additional appSettings.json settings](#additional-appSettings.json-settings)|
 ||Schema files for json validation|
 ||Custom property support|
 ||[Threaded database updates](#threaded-database-updates)|
