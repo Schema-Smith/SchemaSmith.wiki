@@ -12,7 +12,7 @@
 ||[Customizable Product and Template script folders](#customizable-product-and-template-script-folders)|
 ||[Secondary Server Support](#secondary-server-support)|
 ||Support for [index only table quenches](#index-only-table-quenches)|
-||[Hooks for custom table drop and restore processes](hooks-for-custom-table-drop-and-restore-processes)|
+||[Hooks for custom table drop and restore processes](#hooks-for-custom-table-drop-and-restore-processes)|
 |SchemaHammer||
 ||UI for maintaining, refactoring and applying metadata in development|
 
