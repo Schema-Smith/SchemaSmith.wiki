@@ -33,7 +33,9 @@ The enterprise edition allows you to:
 
 ### Query tokens
 
-Query tokens can be defined like regular script tokens within either the product or template definition.  They have a special prefix `<*Query*>` in the value of the token to denote this type.  The first column from the resultset of the query is collected and each row will become a line in the string that is replaced.  For the following example:
+Query tokens can be defined like regular script tokens within either the product or template definition.  They have a special prefix `<*Query*>` in the value of the token to denote this type.  The sql query is executed for each database in the template, or once for a product and the first column from the resultset is collected with each row becoming a line in the string that is replaced.  
+
+For the following example:
 
 ```json
 {
