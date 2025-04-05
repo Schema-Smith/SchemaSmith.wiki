@@ -10,7 +10,7 @@
 ||[Query tokens](#query-tokens)|
 ||[File tokens](#file-tokens)|
 ||[Customizable Product and Template script folders](#customizable-product-and-template-script-folders)|
-||Secondary Server Support|
+||[Secondary Server Support](#secondary-server-support)|
 ||Support for index only templates|
 ||Hooks for custom table drop/restore processes|
 |SchemaHammer||
@@ -77,7 +77,7 @@ Because products and templates have different scopes in the quench process (prod
 | :--- | :--- | :--- |
 | Product | | |
 |         | FolderPath | The relative path from the product json file where this particular folder can be found. | 
-|         | ServerToQuench | One of `Primary` `Secondary` or `Both`.  Default is `Primary`.  This property allows support for clustered installations.  Some actions, like creating logins, need to occur on both the primary and secondary servers.  Other actions, like function creation, only need to occur on the primary since it will be synchronized.  The configuration for the primary and secondary servers is setup in the [[appSettings.json]] file. |
+|         | ServerToQuench | One of `Primary` `Secondary` or `Both`.  Default is `Primary`.  This property allows support for clustered installations.  Some actions, like creating logins, need to occur on both the primary and secondary servers.  Other actions, like function creation, only need to occur on the primary since it will be synchronized.  The configuration for the primary and [secondary servers](#secondary-server-support) is setup in the [[appSettings.json]] file. |
 |         | QuenchSlot | One of `Before` or `After`.  This allows for before and after product scripting. |
 | Template | | |
 |          | FolderPath | The relative path from the template json file where this particular folder can be found. |
@@ -112,3 +112,12 @@ A sample template script folder setup may be something like this added to your `
 ```
 > [!IMPORTANT]
 > The order the folders are declared is the order they will be processed within their respective slots.  In other words, if in the example above you moved `Schemas` above `MigrationScripts/Before`, the order processed would still be `MigrationScripts/Before`, `Schemas`, `DataTypes` and so on.
+
+### Secondary Server Support
+
+Schema Quench supports clustered sql server installations.  There are at least two cases where you may need to quench parts of your configuration against a secondary set of servers:
+
+* Logins 
+* Jobs
+
+Secondary servers can be defined in the [[appSettings.json|Enterprise Edition appSettings.json]] and configured for use in [Product Script Folders](#customizable-product-and-template-script-folders)
