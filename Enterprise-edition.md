@@ -8,7 +8,7 @@
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
 ||[Query tokens](#query-tokens)|
-||File tokens|
+||[File tokens]](#file-tokens)|
 ||Customizable Product and Template Script folders|
 ||Secondary Server Support|
 ||Support for index only templates|
@@ -51,3 +51,5 @@ the value that would be in the key `DatabaseList` would be
 master
 tempdb
 ```
+
+### File tokens
