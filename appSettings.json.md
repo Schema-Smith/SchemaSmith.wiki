@@ -10,4 +10,4 @@
 
 After the appSettings file is loaded, environment variables are applied.  The above settings can be set via setx commands or standard windows environment variables using the prefix `QuenchSettings_`.  You can even override various production configuration like for setting [[Script Tokens]], see the [docker-compose.yml](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/docker-compose.yml) for an example of this usage.
 
-More [[configuration options|Enterprise Edition appSettings.json]] are available in the [[Enterprise edition]].
+More [configuration options](Enterprise-edition#additional-appsettingsjson-settings) are available in the [[Enterprise edition]].
