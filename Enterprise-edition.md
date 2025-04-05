@@ -4,7 +4,7 @@
 | - | - |
 |SchemaQuench||
 ||[Additional appSettings.json settings](#additional-appSettingsjson-settings)|
-||[Json validation of schema files](#Json validation of schema files)|
+||[Json validation of schema files](#Json-validation-of-schema-files)|
 ||Custom property support|
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
