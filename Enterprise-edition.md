@@ -70,3 +70,15 @@ For the following example:
 You could have json file content loaded in to the MyTableData token so that in a later script you could insert it into a table.  Likewise for binary content, you can have a file loaded so you could register an assembly or insert an image into a table.
 
 ### Customizable Product and Template script folders
+
+Because products and templates have different scopes in the quench process (product is global in scope and template is database by database), they each have their own folder customizations that can be done.  
+
+| Folder type | Property | Description |
+| :--- | :--- | :--- |
+| Product | | |
+|         | FolderPath | The relative path from the product json file where this particular folder can be found. | 
+|         | ServerToQuench | One of `Primary` `Secondary` or `Both`.  Default is `Primary`.  This property allows support for clustered installations.  Some actions, like creating logins, need to occur on both the primary and secondary servers.  Other actions, like function creation, only need to occur on the primary since it will be synchronized.  The configuration for the primary and secondary servers is setup in the [[appSettings.json]] file. |
+|         | QuenchSlot ||
+|         | ||
+
+ 
