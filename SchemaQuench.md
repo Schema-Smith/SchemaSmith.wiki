@@ -1,14 +1,12 @@
 ### What is SchemaQuench
 
-`SchemaQuench` is an opinionated, state based, database migration tool. Similar in concept to HashiCorp's Terraform, `SchemaQuench` takes the desired end state for a set of databases in the form of [[metadata]] and transforms whatever server it is applied to making it match that state. 
+`SchemaQuench` is an opinionated, state based, database migration tool. Similar in concept to HashiCorp's Terraform, `SchemaQuench` takes the desired end state for a set of databases in the form of [[metadata]] and transforms whatever server it is applied to making it match that state.  We call this process of applying your metadata to a physical server `quenching`.  
 
-### Why not just use typical migration scripts to maintain a server?
-Migrations show the evolution of a database over time. While that may be fine for seeing how a database has progressed, you can not tell what the current state of that database is at this very moment. That is where a state based approach is superior.
+### Quick start
 
-The state of your metadata repository at the time of your last release is an exact representation of what your server should be. Going with this approach, treats your sql server code like any other production code, guaranteeing that they are always in sync.
+1. Extract your metadata with [[SchemaTongs]]
+2. Define your [[Product]]
+3. Define each [[Template]]
+4. Configure your [[appSettings.json]] file
+5. Run `SchemaQuench` from the command line against a development server you want to see update.
 
-Keeping the metadata under source control also gives you the ability to easily see the state of the schema from build to build or release to release. Migration scripts require opening each one in sequence to see the changes which is much harder. You have to track down all the scripts that reference an object and look at the definition or changes in each to figure out the final state. With schema checked in like code you can easily diff the changes between commits on a per object bases. You can see who changed each one and why much more simply.
-
-### More that just a database migration
-
-`SchemaQuench` allows you to define your [[product]] domain, describing in code whatever logic you may have about how to navigate your environment.  This method allows you to colocate products within the same server or database but at the same time, clearly define ownership.  Doing so takes away the burden of walking each environment and having to write custom logic to discover every database making up an environment.
