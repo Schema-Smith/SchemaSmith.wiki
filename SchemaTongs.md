@@ -6,7 +6,8 @@ Simply point the application at each of your databases and everything within the
 
 ### Quick start
 
-#### appSettings.json
+1. Configure your `appSettings.json` file
+
 | Setting | Value |
 | :--- | :--- |
 | Target:Server    | The server to connect and extract from. |
@@ -15,7 +16,9 @@ Simply point the application at each of your databases and everything within the
 | Target:Database  | The database to extract from. | 
 | Target:Directory | The path to write the metadata files to. |
 
-After setting up the `appSettings.json` file run the application from the command line and tongs will begin the extraction process.  The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`.
+2. Run the application from the command line and tongs will begin the extraction process.  
+
+The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`.
 
 ### What is exported
 
