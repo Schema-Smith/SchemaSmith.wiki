@@ -102,4 +102,4 @@ Tables are defined via JSON files in an intuitive metadata format.
 * Table level check constraints
 * Full text indexes
 
-If you do not require a property, for example, table compression, simply do not include it in the definition.  In most cases, as long it is not something that is required (like name), you can reasonably expect it to default as you would think.  If there is any doubt, you can always look at the [update logic](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/SchemaQuench/Scripts/SchemaSmith.TableQuench.sql).  
+If you do not require a property, for example, table compression, simply do not include it in the definition.  In most cases, as long it is not something that is required (like name), you can reasonably expect it to default as you would think.  If there is any doubt, you can always look at the [update logic](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/Schema/Scripts/SchemaSmith.TableQuench.sql).  
