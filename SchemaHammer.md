@@ -9,6 +9,8 @@ You can absolutely do that or use `SSMS` or Jet Brain's `DataGrip`.  A few reaso
 * Table json editing in a familiar treeview format.  
 * Syntax highlighting for column defaults, expressions or any other place a sql fragment may be.
 * Help in defining products and templates.
+* Script token editing.
+* Script folder customization.
 * Rename refactoring.
 * Powerful search capabilities.
 * Ability to apply an object as you edit it.
