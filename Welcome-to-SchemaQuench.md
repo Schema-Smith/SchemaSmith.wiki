@@ -1,5 +1,3 @@
-# Welcome to the SchemaQuench wiki!  
-
 SchemaQuench is an opinionated, state based, database migration tool. Similar in concept to HashiCorp's Terraform, SchemaQuench takes the desired end state for a set of databases in the form of [[metadata]] and transforms whatever server it is applied to making it match that state. 
 
 ### Why not just use typical migration scripts to maintain a server?
