@@ -44,7 +44,8 @@ The free version supports script token declaration within the product definition
 
 The enterprise edition allows you to:
 * Define script tokens in templates.
-* Reference any script token within any sql script.  
+* Reference any script token within any sql script (including migration scripts and object scripts).
+* The `TableSchema` token is automatically added at the template level and contains a json array of all of the table json objects.    
 
 > [!IMPORTANT]
 > If a token is defined in both the product and template, location closest to the script wins.  In other words, if there is script token being used with a stored procedure, the template token would be used.  If the token were being used with in the product validation script, the product one would be used.
