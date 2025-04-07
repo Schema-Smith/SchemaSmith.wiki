@@ -11,4 +11,4 @@
 5. Run `SchemaQuench` from the command line against a development server you want to see update.
 
 > [!TIP]
-> Try defining just a handful of objects to begin with.  You can incrementally introduce objects to your environment until your have gotten everything under source control.  `SchemaQuench` does not attempt to manage objects it does not know about.
+> Try defining just a handful of objects to begin with.  You can incrementally introduce objects to your environment until your have gotten everything under source control and feel comfortable with the process.  `SchemaQuench` does not attempt to manage objects it does not know about.
