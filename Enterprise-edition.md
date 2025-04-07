@@ -28,11 +28,11 @@ In addition to what is documented in [[appSettings.json]] there are a few additi
 
 ### Json validation of schema files
 
-In the root of your product, if there is a folder named `.json-schemas` with a file in it named `tables.schema` it will be loaded and validated against.  `SchemaHammer` uses this file to enforce what properties are required to be set and what UI elements to show for certain  columns (ie, a date-picker for date columns).
+In the root of your product, if there is a folder named `.json-schemas` with a file in it named `tables.schema` it will be loaded and validated against.  `SchemaHammer` uses this file to drive SchemaHammer editor behavior for [custom properties](#custom-property-support).  It can also be useful for setting up a github action to validate your schemas on check-in.  
 
 ### Custom property support
 
-You can project your own metadata on top of the standard table definition by adding custom properties and types to the table schema.  This allows you to do things like add your own documentation property to each table.  When you view a table in `SchemaHammer` you would see this documentation property like it just another property of the table.  Upon quenching the table, that property will become available in the update json for you to handle in a custom manner at runtime (ie, you could add this documentation as an extended property to the table in question).
+You can project your own metadata on top of the standard table definition by adding custom properties and types to the table schema.  This allows you to do things like add your own documentation property to each table.  When you view a table in `SchemaHammer` you would see this documentation property like it just another property of the table.  Upon quenching the table, that property will become available as a [TableSchema script token](#script-tokens) for you to handle in a custom manner at runtime (ie, you could add this documentation as an extended property to the table in question).  
 
 ### Threaded database updates
 
