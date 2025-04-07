@@ -144,7 +144,11 @@ Secondary servers can be defined in the [[appSettings.json|Enterprise Edition ap
 
 ### Index Only Table Quenches
 
-This option is for supporting products that use transactional replication and need to have different indexes in the replica than in the publisher.  For this use case, you can define your tables with just the `schema`, `name` and `indexes` properties.
+This option is for use cases such as:
+* Supporting products that use transactional replication and need to have different indexes in the replica than in the publisher.  
+* Maintaining indexes on a self hosted 3rd party database.
+
+For these use cases, you can define your tables with just the `schema`, `name` and `indexes` properties.
 
 This option can be defined in the `template.json` like:
 ```json
