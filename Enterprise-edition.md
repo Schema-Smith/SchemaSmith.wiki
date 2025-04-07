@@ -140,7 +140,9 @@ Schema Quench supports clustered sql server installations.  There are at least t
 * Logins 
 * Jobs
 
-Secondary servers can be defined in the [[appSettings.json|Enterprise Edition appSettings.json]] and configured for use in [Product Script Folders](#customizable-product-and-template-script-folders)
+Secondary servers can be defined in the [[appSettings.json|Enterprise Edition appSettings.json]] and configured for use in [Product Script Folders](#customizable-product-and-template-script-folders).  
+
+Additionally there is the ability to add the `ServerToQuench` in the template.json which can be `Primary`, `Secondary` or `Both` just like the product folder definition.  A use case for this would be to apply objects to master on both servers or any database not part of the availability group.
 
 ### Index Only Table Quenches
 
