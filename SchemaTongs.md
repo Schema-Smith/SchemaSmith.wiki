@@ -24,12 +24,12 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 | Objects | Directory |
 | :--- | :--- |
-| Tables | `Target:Directory`\`Target:Database`\Tables |
-| Schemas | `Target:Directory`\`Target:Database`\Schemas |
-| User Defined Types | `Target:Directory`\`Target:Database`\DataTypes |
-| User Defined Functions | `Target:Directory`\`Target:Database`\Functions |
-| Views | `Target:Directory`\`Target:Database`\Views |
-| Stored Procedures | `Target:Directory`\`Target:Database`\Procedures |
-| Triggers | `Target:Directory`\`Target:Database`\Triggers |
-| Full Text Catalogs | `Target:Directory`\`Target:Database`\FullTextCatalogs |
-| Full Text Stop Lists | `Target:Directory`\`Target:Database`\FullTextStopLists |
+| Tables | `Target:Directory`\\`Target:Database`\Tables |
+| Schemas | `Target:Directory`\\`Target:Database`\Schemas |
+| User Defined Types | `Target:Directory`\\`Target:Database`\DataTypes |
+| User Defined Functions | `Target:Directory`\\`Target:Database`\Functions |
+| Views | `Target:Directory`\\`Target:Database`\Views |
+| Stored Procedures | `Target:Directory`\\`Target:Database`\Procedures |
+| Triggers | `Target:Directory`\\`Target:Database`\Triggers |
+| Full Text Catalogs | `Target:Directory`\\`Target:Database`\FullTextCatalogs |
+| Full Text Stop Lists | `Target:Directory`\\`Target:Database`\FullTextStopLists |
