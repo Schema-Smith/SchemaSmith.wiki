@@ -24,12 +24,12 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 | Objects | Directory |
 | :--- | :--- |
-| Tables | `Target:Directory`\Tables |
-| Schemas | `Target:Directory`\Schemas |
-| User Defined Types | `Target:Directory`\DataTypes |
-| User Defined Functions | `Target:Directory`\Functions |
-| Views | `Target:Directory`\Views |
-| Stored Procedures | `Target:Directory`\Procedures |
-| Triggers | `Target:Directory`\Triggers |
-| Full Text Catalogs | `Target:Directory`\FullTextCatalogs |
-| Full Text Stop Lists | `Target:Directory`\FullTextStopLists |
+| Tables | `Target:Directory`\`Target:Database`\Tables |
+| Schemas | `Target:Directory`\`Target:Database`\Schemas |
+| User Defined Types | `Target:Directory`\`Target:Database`\DataTypes |
+| User Defined Functions | `Target:Directory`\`Target:Database`\Functions |
+| Views | `Target:Directory`\`Target:Database`\Views |
+| Stored Procedures | `Target:Directory`\`Target:Database`\Procedures |
+| Triggers | `Target:Directory`\`Target:Database`\Triggers |
+| Full Text Catalogs | `Target:Directory`\`Target:Database`\FullTextCatalogs |
+| Full Text Stop Lists | `Target:Directory`\`Target:Database`\FullTextStopLists |
