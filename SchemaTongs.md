@@ -11,7 +11,7 @@ Simply point the application at each of your databases and everything within the
 | Setting | Value |
 | :--- | :--- |
 | Target:Server    | The server to connect and extract from. |
-| Target:User.     | The user to authenticate with.  Leave blank to use windows authentication. |
+| Target:User      | The user to authenticate with.  Leave blank to use windows authentication. |
 | Target:Password  | The password to authenticate with.  Leave blank to use windows authentication. |
 | Target:Database  | The database to extract from. | 
 | Target:Directory | The path to write the metadata files to. |
