@@ -1,1 +1,1 @@
-![SchemaSmith company logo](https://SchemaSmith.com/images/products/dev-cycle.ico)
+![SchemaSmith company logo](https://SchemaSmith.com/images/product/dev-cycle.ico)
