@@ -8,10 +8,9 @@
 - **Product and Template Definition Assistance**: Facilitates the creation and management of reusable schema components
 - **Script Token Editing**: Customize and manage script tokens efficiently
 - **Customizable Script Folders**: Organize scripts to suit your project's structure
-- **Rename Refactoring**: Safely rename schema objects
 - **Advanced Search Capabilities**: Quickly locate and navigate to schema elements
 - **Live Object Application**: Apply changes to objects in real-time during editing
-- **Git Integration**: Seamlessly track and manage schema changes with version control
+- **Custom Menu System**: Integrate your favorite source control tools, difference editors and more.
 
 ## Where SchemaHammer Fits
 ```mermaid
