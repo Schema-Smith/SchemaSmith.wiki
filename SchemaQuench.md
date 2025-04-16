@@ -1,14 +1,40 @@
-### What is SchemaQuench
+# SchemaQuench
 
-`SchemaQuench` is an opinionated, state based, database migration tool. Similar in concept to HashiCorp's Terraform, `SchemaQuench` takes the desired end state for a set of databases in the form of [[metadata]] and transforms whatever server it is applied to making it match that state.  We call this process of applying your metadata to a physical server `quenching`.  
+## Overview
 
-### Quick start
+**SchemaQuench** is a state-based, opinionated database migration tool inspired by the principles of infrastructure-as-code tools like HashiCorp's Terraform. It enables you to define the desired end state of your SQL Server databases using metadata and applies these definitions to target servers, ensuring consistency and repeatability across environments. We refer to this process as **quenching**.
 
-1. Extract your metadata with [[SchemaTongs]]
-2. Define your [[Product]]
-3. Define each [[Template]]
-4. Configure your [[appSettings.json]] file
-5. Run `SchemaQuench` from the command line against a development server you want to see update.
+## Why Choose SchemaQuench?
+
+Traditional migration scripts track changes over time but can become cumbersome and error-prone, especially in complex environments. SchemaQuench offers a declarative approach, focusing on the desired final state rather than the sequence of changes. This methodology:
+
+- **Ensures Consistency**: Aligns your database schema with the defined metadata, reducing discrepancies between environments.
+- **Simplifies Version Control**: Treats database schema as code, facilitating easier tracking, reviewing, and auditing of changes.
+- **Enhances Automation**: Integrates seamlessly into CI/CD pipelines, promoting automated deployments.
+
+## Quick Start Guide
+
+Follow these steps to get started with SchemaQuench:
+
+1. **Extract Metadata with SchemaTongs**: Use SchemaTongs to extract your existing database schema into metadata files.
+2. **Define Your Product**: Organize your metadata into a product structure that represents your application's domain.
+3. **Create Templates**: Develop templates that define how your metadata should be applied to each database.
+4. **Configure Settings**: Set up your `appSettings.json` file to specify connection strings, target environment, and other configurations.
+5. **Run SchemaQuench**: Execute SchemaQuench from the command line to apply your metadata to the target server.
 
 > [!TIP]
-> Try defining just a handful of objects to begin with.  You can incrementally introduce objects to your environment until your have gotten everything under source control and feel comfortable with the process.  `SchemaQuench` does not attempt to manage objects it does not know about.
+> Start by defining a small subset of your database objects. Gradually expand as you gain confidence, ensuring that each step is manageable and verifiable.
+
+## Best Practices
+
+- **Incremental Adoption**: Begin with non-critical objects to familiarize yourself with the tool's workflow.
+- **Version Control Integration**: Keep your metadata files under source control to track changes and collaborate effectively.
+- **Environment Segregation**: Use different configurations for development, staging, and production to prevent accidental deployments.
+- **Regular Validation**: Periodically validate that the target databases match the desired state defined in your metadata.
+
+## Additional Resources
+
+- [SchemaTongs Documentation](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaTongs): Learn how to extract metadata from your databases.
+- [Product Definition Guide](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Product): Understand how to structure your metadata into products.
+- [Template Creation Tutorial](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Template): Discover how to create templates for different environments.
+- [Configuration Settings Reference](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/appSettings.json): Explore the configuration options available in `appSettings.json`.
