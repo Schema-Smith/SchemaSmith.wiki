@@ -1,19 +1,33 @@
-### What is SchemaHammer
+## Overview
+**SchemaHammer** serves as your primary workspace for daily database schema development and refactoring.  While **SchemaTongs** initiates your metadata journey and **SchemaQuench** applies your defined schema to target environments, SchemaHammer functions as your IDE for continuous schema evolution.
 
-`SchemaHammer` is intended to be the place you live day to day.  While `SchemaTongs` helps to start your metadata journey and `SchemaQuench` makes your intentions manifest, `SchemaHammer` is your IDE for day to day refactoring and revision.
+## Key Features
 
-### Why not just use notepad?
+- **Intuitive JSON Table Editing**: Modify table structures using a familiar treeview interface
+- **SQL Syntax Highlighting**: Enhances readability for column defaults, expressions, and SQL fragments
+- **Product and Template Definition Assistance**: Facilitates the creation and management of reusable schema components
+- **Script Token Editing**: Customize and manage script tokens efficiently
+- **Customizable Script Folders**: Organize scripts to suit your project's structure
+- **Rename Refactoring**: Safely rename schema objects
+- **Advanced Search Capabilities**: Quickly locate and navigate to schema elements
+- **Live Object Application**: Apply changes to objects in real-time during editing
+- **Git Integration**: Seamlessly track and manage schema changes with version control
 
-You can absolutely do that or use `SSMS` or Jet Brain's `DataGrip`.  A few reasons you may want to use `SchemaHammer`
+## Where SchemaHammer Fits
+```mermaid
+graph LR
+    A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
+    B --> C[SchemaQuench: Apply Metadata to Target Server]
 
-* Table json editing in a familiar treeview format.  
-* Syntax highlighting for column defaults, expressions or any other place a sql fragment may be.
-* Help in defining products and templates.
-* Script token editing.
-* Script folder customization.
-* Rename refactoring.
-* Powerful search capabilities.
-* Ability to apply an object as you edit it.
-* Git integration.
+    classDef tool fill:#1e2a38,stroke:#4fc3f7,stroke-width:2px,color:#ffffff;
+    class B tool;
+```
+
+## Additional Resources
+
+- **Defining Tables**:How [[tables|Defining Tables]] are defined
+- **Metadata Management**: How [[metadata]] is structured
+- **Script Tokens**: What is a [[Script Token|Script Tokens]]
+- **Templates**: What is a [[Template]]
 
 SchemaHammer is available in the [[Enterprise edition]]. 
