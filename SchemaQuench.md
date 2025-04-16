@@ -10,6 +10,16 @@ Traditional migration scripts track changes over time but can become cumbersome 
 - **Simplifies Version Control**: Treats database schema as code, facilitating easier tracking, reviewing, and auditing of changes.
 - **Enhances Automation**: Integrates seamlessly into CI/CD pipelines, promoting automated deployments.
 
+```mermaid
+graph LR
+    A[Source Database] --> B[SchemaTongs: Extract Metadata]
+    B --> C[SchemaHammer: Edit & Revise Metadata]
+    C --> D[SchemaQuench: Apply Metadata to Target Server]
+
+    classDef tool fill:#1e2a38,stroke:#4fc3f7,stroke-width:2px,color:#ffffff;
+    class D tool;
+```
+
 ## Quick Start Guide
 
 Follow these steps to get started with SchemaQuench:
