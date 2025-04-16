@@ -44,7 +44,7 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 | Views | `Target:Directory`\\`Target:Database`\Views |
 | Stored Procedures | `Target:Directory`\\`Target:Database`\Procedures |
 | Triggers | `Target:Directory`\\`Target:Database`\Triggers |
-| Database DDL Triggers | `Target:Directory`\\`Target:Database`\DDLTriggers |
+| DDL Triggers | `Target:Directory`\\`Target:Database`\DDLTriggers |
 | Full Text Catalogs | `Target:Directory`\\`Target:Database`\FullTextCatalogs |
 | Full Text Stop Lists | `Target:Directory`\\`Target:Database`\FullTextStopLists |
 
