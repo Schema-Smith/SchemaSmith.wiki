@@ -4,9 +4,9 @@
 
 SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL Server schema** like source code—so your database can be versioned, automated, and deployed just like the rest of your tech stack.
 
-## Why SchemaSmith?
+## Why SchemaSmithy?
 
-Instead of fragile migration scripts and guesswork, SchemaSmith gives you:
+Instead of fragile migration scripts and guesswork, SchemaSmithy gives you:
 
 - Schema-as-code clarity with editable metadata.
 - Git-friendly workflows and full version control.
@@ -31,13 +31,13 @@ Migration scripts tell the story of how your schema evolved, but they don’t te
 
 This means your SQL Server schema is always in sync with your source control. You gain full traceability, the ability to diff per-object changes between builds, and a clear history of *what changed*, *when*, and *why*.
 
-Contrast that with traditional migrations, which require manually piecing together changes across multiple files to understand the final structure. With SchemaSmith, the current state is always explicit.
+Contrast that with traditional migrations, which require manually piecing together changes across multiple files to understand the final structure. With SchemaSmithy, the current state is always explicit.
 
 ---
 
 ## Define Product Boundaries
 
-Use SchemaSmith to:
+Use SchemaSmithy to:
 
 - Easily model multiple applications or teams in a single server.
 - Keep each domain isolated in its own metadata repository.
