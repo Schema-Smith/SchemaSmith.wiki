@@ -1,12 +1,24 @@
-### What is SchemaTongs
+## Overview
 
-`SchemaTongs` is a command-line tool for extracting all of your database objects into files that can be consumed by [[SchemaQuench]].  A normal workflow is to first use `SchemaTongs` to extract all of your objects.  After the initial setup of your repository, you can either directly edit your repository files and lean on your CI or use `SchemaTongs` to extract your objects from your local server after you have your changes worked out and check-in those files.  
+SchemaTongs is the starting point of the SchemaSmith workflow. It connects to a SQL Server database and extracts metadata representing the current state of that database — tables, procedures, views, etc. This metadata becomes the raw material that feeds into the SchemaSmith toolchain for shaping and deploying your desired state across environments.  We call this initial process of extracting schema definitions casting the database.
 
 Simply point the application at each of your databases and everything within them will be extracted out to the folder of your choosing.  
 
-### Quick start
+## Where SchemaTongs Fits
+```mermaid
+graph LR
+    A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
+    B --> C[SchemaQuench: Apply Metadata to Target Server]
 
-1. Configure your `appSettings.json` file
+    classDef tool fill:#1e2a38,stroke:#4fc3f7,stroke-width:2px,color:#ffffff;
+    class A tool;
+```
+
+## Quick Start Guide
+
+Follow these steps to get started with SchemaQuench:
+
+1. **Configure your `appSettings.json` file**:
 
 | Setting | Value |
 | :--- | :--- |
@@ -16,11 +28,12 @@ Simply point the application at each of your databases and everything within the
 | Target:Database  | The database to extract from. | 
 | Target:Directory | The path to write the metadata files to. |
 
-2. Run the application from the command line and tongs will begin the extraction process.  
+2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  
+3. **Shape your metadata**: Move on to editing your metadata with [[SchemaHammer]] or your favorite text editor.
 
 The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`.
 
-### What is exported
+## What is exported
 
 | Objects | Directory |
 | :--- | :--- |
@@ -33,3 +46,17 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 | Triggers | `Target:Directory`\\`Target:Database`\Triggers |
 | Full Text Catalogs | `Target:Directory`\\`Target:Database`\FullTextCatalogs |
 | Full Text Stop Lists | `Target:Directory`\\`Target:Database`\FullTextStopLists |
+
+## Best Practices
+
+- **Incremental Adoption**: Begin with non-critical objects to familiarize yourself with the tool's workflow.
+- **Version Control Integration**: Keep your metadata files under source control to track changes and collaborate effectively.
+- **Environment Segregation**: Use different configurations for development, staging, and production to prevent accidental deployments.
+- **Regular Validation**: Periodically validate that the target databases match the desired state defined in your metadata.
+
+## Additional Resources
+
+- [SchemaQuench Documentation](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaQuench): Learn how to quench your databases.
+- [Product Definition Guide](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Product): Understand how to structure your metadata into products.
+- [Template Creation Tutorial](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Template): Discover how to create templates for different environments.
+- [Configuration Settings Reference](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/appSettings.json): Explore the configuration options available in `appSettings.json`.
