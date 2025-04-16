@@ -25,7 +25,7 @@ graph LR
 
 ## Additional Resources
 
-- **Defining Tables**:How [[tables|Defining Tables]] are defined
+- **Defining Tables**: How [[tables|Defining Tables]] are defined
 - **Metadata Management**: How [[metadata]] is structured
 - **Script Tokens**: What is a [[Script Token|Script Tokens]]
 - **Templates**: What is a [[Template]]
