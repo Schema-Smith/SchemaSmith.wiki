@@ -59,7 +59,7 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 - **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaHammer) for your metadata.
 - **SchemaQuench**: Learn how to [quench](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaQuench) your databases.
+- **Configuration Settings Reference**: Explore the [configuration options](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/appSettings.json) available in `appSettings.json`.
 - **Product Definition Guide**: Understand how to [structure your metadata](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Product) into products.
 - **Template Creation Tutorial**: Discover how to [create templates](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Template) for different environments.
-- **Configuration Settings Reference**: Explore the [configuration options](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/appSettings.json) available in `appSettings.json`.
 - **Product Demos**: Known sample databases converted to our [metadata format](https://github.com/Schema-Smith/SchemaSmithDemos).
