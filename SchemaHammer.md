@@ -24,6 +24,8 @@ graph LR
 
 ## Additional Resources
 
+- **SchemaTongs**: How to [cast](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaTongs) your metadata.
+- **SchemaQuench**: Learn how to [quench](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaQuench) your databases.
 - **Defining Tables**: How [[tables|Defining Tables]] are defined
 - **Metadata Management**: How [[metadata]] is structured
 - **Script Tokens**: What is a [[Script Token|Script Tokens]]
