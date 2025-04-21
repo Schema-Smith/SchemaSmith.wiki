@@ -22,11 +22,26 @@ Follow these steps to get started with SchemaQuench:
 
 | Setting | Value |
 | :--- | :--- |
-| Target:Server    | The server to connect and extract from. |
-| Target:User      | The user to authenticate with.  Leave blank to use windows authentication. |
-| Target:Password  | The password to authenticate with.  Leave blank to use windows authentication. |
-| Target:Database  | The database to extract from. | 
-| Target:Directory | The path to write the metadata files to. |
+| Source:Server                  | The server to connect and extract from. |
+| Source:User                    | The user to authenticate with.  Leave blank to use windows authentication. |
+| Source:Password                | The password to authenticate with.  Leave blank to use windows authentication. |
+| Source:Database                | The database to extract from. | 
+| Product:Path                   | The base path for the product to write the metadata files to. |
+| Product:Name                   | The product name to write in the product.json if one doesn't yet exist. |
+|                                | The product name will default to the final directory in the Path if not provided. |
+| Template:Name                  | The template name to write in the template.json if one doesn't yet exist. |
+|                                | The template name will default to Source:Database if not provided. |
+|ShouldCast:Tables               | Indicates whether Tables should be included in the current export. Defaults to true. |
+|ShouldCast:Schemas              | Indicates whether Schemas should be included in the current export. Defaults to true. |
+|ShouldCast:UserDefinedTypes     | Indicates whether User Defined Types should be included in the current export. Defaults to true. |
+|ShouldCast:UserDefinedFunction  | Indicates whether User Defined Functions should be included in the current export. Defaults to true. |
+|ShouldCast:Views                | Indicates whether Views should be included in the current export. Defaults to true. |
+|ShouldCast:StoredProcedures     | Indicates whether Stored Procedures should be included in the current export. Defaults to true. |
+|ShouldCast:TableTriggers        | Indicates whether Table Triggers should be included in the current export. Defaults to true. |
+|ShouldCast:Catalogs             | Indicates whether Full Text Catalogs should be included in the current export. Defaults to true. |
+|ShouldCast:StopLists            | Indicates whether Full Text Stop Lists should be included in the current export. Defaults to true. |
+|ShouldCast:DDLTriggers          | Indicates whether Database DDL Triggers should be included in the current export. Defaults to true. |
+|ShouldCast:XMLSchemaCollections | Indicates whether XML Schema Collections should be included in the current export. Defaults to true. |
 
 2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  
 3. **Shape your metadata**: Move on to editing your metadata with [[SchemaHammer]] or your favorite text editor.
