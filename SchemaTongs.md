@@ -52,16 +52,22 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 | Objects | Directory |
 | :--- | :--- |
-| Tables | `Target:Directory`\\`Target:Database`\Tables |
-| Schemas | `Target:Directory`\\`Target:Database`\Schemas |
-| User Defined Types | `Target:Directory`\\`Target:Database`\DataTypes |
-| User Defined Functions | `Target:Directory`\\`Target:Database`\Functions |
-| Views | `Target:Directory`\\`Target:Database`\Views |
-| Stored Procedures | `Target:Directory`\\`Target:Database`\Procedures |
-| Triggers | `Target:Directory`\\`Target:Database`\Triggers |
-| DDL Triggers | `Target:Directory`\\`Target:Database`\DDLTriggers |
-| Full Text Catalogs | `Target:Directory`\\`Target:Database`\FullTextCatalogs |
-| Full Text Stop Lists | `Target:Directory`\\`Target:Database`\FullTextStopLists |
+| product.json | `Product:Path` |
+| template.json | `Product:Path`\Templates\\`Template:Name` |
+| Tables | `Product:Path`\Templates\\`Template:Name`\Tables |
+| Schemas | `Product:Path`\Templates\\`Template:Name`\Schemas |
+| User Defined Types | `Product:Path`\Templates\\`Template:Name`\DataTypes |
+| User Defined Functions | `Product:Path`\Templates\\`Template:Name`\Functions |
+| Views | `Product:Path`\Templates\\`Template:Name`\Views |
+| Stored Procedures | `Product:Path`\Templates\\`Template:Name`\Procedures |
+| Triggers | `Product:Path`\Templates\\`Template:Name`\Triggers |
+| DDL Triggers | `Product:Path`\Templates\\`Template:Name`\DDLTriggers |
+| Full Text Catalogs | `Product:Path`\Templates\\`Template:Name`\FullTextCatalogs |
+| Full Text Stop Lists | `Product:Path`\Templates\\`Template:Name`\FullTextStopLists |
+
+## Export Notes
+- **product.json**: Will be created for the first cast to a given product path. Will have new templates added to the TemplateOrder. You should tweak any properties such as the ValidationScript to suit your actual needs.
+- **template.json**: Will be created for the first cast to a given template path. You should tweak any properties such as the DatabaseIdentificationScript and VersionStampScript to suit your actual needs.
 
 ## Best Practices
 
