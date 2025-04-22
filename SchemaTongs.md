@@ -27,14 +27,12 @@ Follow these steps to get started with SchemaQuench:
 | Source:Password                | The password to authenticate with.  Leave blank to use windows authentication. |
 | Source:Database                | The database to extract from. | 
 | Product:Path                   | The base path for the product to write the metadata files to. |
-| Product:Name                   | The product name to write in the product.json if one doesn't yet exist. |
-|                                | The product name will default to the final directory in the Path if not provided. |
-| Template:Name                  | The template name to write in the template.json if one doesn't yet exist. |
-|                                | The template name will default to Source:Database if not provided. |
+| Product:Name                   | The product name to write in the product.json if one doesn't yet exist. The product name will default to the final directory in the Path if not provided. |
+| Template:Name                  | The template name to write in the template.json if one doesn't yet exist. The template name will default to Source:Database if not provided. |
 |ShouldCast:Tables               | Indicates whether Tables should be included in the current export. Defaults to true. |
 |ShouldCast:Schemas              | Indicates whether Schemas should be included in the current export. Defaults to true. |
 |ShouldCast:UserDefinedTypes     | Indicates whether User Defined Types should be included in the current export. Defaults to true. |
-|ShouldCast:UserDefinedFunction  | Indicates whether User Defined Functions should be included in the current export. Defaults to true. |
+|ShouldCast:UserDefinedFunctions | Indicates whether User Defined Functions should be included in the current export. Defaults to true. |
 |ShouldCast:Views                | Indicates whether Views should be included in the current export. Defaults to true. |
 |ShouldCast:StoredProcedures     | Indicates whether Stored Procedures should be included in the current export. Defaults to true. |
 |ShouldCast:TableTriggers        | Indicates whether Table Triggers should be included in the current export. Defaults to true. |
