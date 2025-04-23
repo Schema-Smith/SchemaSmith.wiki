@@ -1,6 +1,6 @@
 ## What is a template?
 
-A template is a metadata representation of a database.  Conceptually, in object oriented terms, a template is a class and a database is an instance.  A template defines what a database should "look like".
+A template is a metadata representation of a database.  Conceptually, in object oriented terms, a template is a class and a database is an instance.  A template defines what a database should `look like`.
 
 The `Test Product` has multiple templates defined:
 
