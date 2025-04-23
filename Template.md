@@ -1,4 +1,4 @@
-### What is a template?
+## What is a template?
 
 A template is a metadata representation of a database.  Conceptually, in object oriented terms, a template is a class and a database is an instance.  A template defines what a database should "look like".
 
@@ -24,7 +24,7 @@ The `Test Product` has multiple templates defined:
 }
 ```
 
-### Properties defined
+## Properties defined
 | Property | Description |
 | :--- | ---- |
 | Name | The name of the template is referenced by the `TemplateOrder` in the [[product.json|Product]].|
