@@ -24,11 +24,9 @@ graph LR
 
 Follow these steps to get started with SchemaQuench:
 
-1. **Extract Metadata with SchemaTongs**: Use SchemaTongs to extract your existing database schema into metadata files.
-2. **Define Your Product**: Organize your metadata into a product structure that represents your application's domain.
-3. **Create Templates**: Develop templates that define how your metadata should be applied to each database.
-4. **Configure Settings**: Set up your `appSettings.json` file to specify connection strings, target environment, and other configurations.
-5. **Run SchemaQuench**: Execute SchemaQuench from the command line to apply your metadata to the target server.
+1. **Extract Metadata with SchemaTongs**: Use SchemaTongs to cast your existing database schema into metadata files.
+2. **Configure Settings**: Set up your `appSettings.json` file to specify connection details, target environment, and other configuration settings.
+3. **Run SchemaQuench**: Execute SchemaQuench from the command line to apply your metadata to the target server.
 
 > [!TIP]
 > Start by defining a small subset of your database objects. Gradually expand as you gain confidence, ensuring that each step is manageable and verifiable.
