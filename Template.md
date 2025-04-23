@@ -33,6 +33,6 @@ The `Test Product` has multiple templates defined:
 | UpdateFillFactor | Whether index fill factors should be updated within this template. Default true. |
 
 > [!IMPORTANT]
-> If there is a high amount of drift within your databases with index fill factors, you may elect to fix this over time instead of paying for all the index recreations at one time.  The alternative is a judicial use incremental releases.   
+> If there is a high amount of drift within your databases with index fill factors, you may elect to fix this over time instead of paying for all the index recreations at one time.  An alternative is the judicial use of incremental releases targeting a few objects per release cycle.   
 
 With the proper definition of templates, you can enable some powerful patterns like the `Multi-Tenant Database Registry`, `Shard Catalog` or `Service Locator` patterns. 
