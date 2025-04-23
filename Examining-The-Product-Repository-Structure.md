@@ -1,8 +1,8 @@
-### Opinionated file structure
+## Opinionated file structure
 
-SchemaQuenchFree has a convention over configuration approach not unlike a Ruby on Rails or Chef project.
+SchemaSmithyFree has a convention over configuration approach not unlike a Ruby on Rails or Chef project.
 
-Based on the [Test Product](https://github.com/Schema-Smith/SchemaQuenchFree/blob/main/TestProducts/ValidProduct)
+Based on the [Test Product](https://github.com/Schema-Smith/SchemaSmithyFree/tree/main/TestProducts/ValidProduct)
 
 ```
 ├── Product.json
@@ -48,7 +48,7 @@ Based on the [Test Product](https://github.com/Schema-Smith/SchemaQuenchFree/blo
         └── Template.json
 ```
 
-### Execution order
+## Execution order
 
 The above folder names are the currently supported functions and show the basic execution order with the exception of the `after migration scripts`.  Those will run last within each [[Template]] update loop.  Additionally, after tables are updated, any object that failed to apply before updating tables are applied again until all dependencies are satisfied and no more errors are generated or further progress can not be made because there is a legitimate error. The [[Migration Scripts]] will run only once unless the file name ends with `[ALWAYS]` before the `.sql` extension indicating that it should run with every deployment. The table files should have `.json` for the extension and all other files should have the `.sql` extension and be executable sql code. Other file extensions will be ignored by the SchemaQuench tool.
 
