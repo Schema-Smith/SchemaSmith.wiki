@@ -30,5 +30,9 @@ The `Test Product` has multiple templates defined:
 | Name | The name of the template is referenced by the `TemplateOrder` in the [[product.json|Product]].|
 | DatabaseIdentificationScript | A result set containing the names of every database that is of `this type`.|
 | VersionStampScript | This script is run last when updating a database of `this type`.  Whatever is in this script block will be executed as a non query (ie, like an insert/update script). |
+| UpdateFillFactor | Whether index fill factors should be updated within this template. Default true. |
+
+> [!TIP]
+> If there is a high amount of drift within your databases with index fill factors, you may elect to fix this over time instead of paying for all the index recreations at one time.  The alternative is a judicial use incremental releases.   
 
 With the proper definition of templates, you can enable some powerful patterns like the `Multi-Tenant Database Registry`, `Shard Catalog` or `Service Locator` patterns. 
