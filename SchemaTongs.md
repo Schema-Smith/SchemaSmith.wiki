@@ -52,19 +52,20 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 | :--- | :--- |
 | product.json | `Product:Path` |
 | template.json | `Product:Path`\Templates\\`Template:Name` |
-| Tables | `Product:Path`\Templates\\`Template:Name`\Tables |
-| Schemas | `Product:Path`\Templates\\`Template:Name`\Schemas |
 | User Defined Types | `Product:Path`\Templates\\`Template:Name`\DataTypes |
-| User Defined Functions | `Product:Path`\Templates\\`Template:Name`\Functions |
-| Views | `Product:Path`\Templates\\`Template:Name`\Views |
-| Stored Procedures | `Product:Path`\Templates\\`Template:Name`\Procedures |
-| Triggers | `Product:Path`\Templates\\`Template:Name`\Triggers |
 | DDL Triggers | `Product:Path`\Templates\\`Template:Name`\DDLTriggers |
 | Full Text Catalogs | `Product:Path`\Templates\\`Template:Name`\FullTextCatalogs |
 | Full Text Stop Lists | `Product:Path`\Templates\\`Template:Name`\FullTextStopLists |
+| Functions | `Product:Path`\Templates\\`Template:Name`\Functions |
+| Procedures | `Product:Path`\Templates\\`Template:Name`\Procedures |
+| Schemas | `Product:Path`\Templates\\`Template:Name`\Schemas |
+| Tables | `Product:Path`\Templates\\`Template:Name`\Tables |
+| Triggers | `Product:Path`\Templates\\`Template:Name`\Triggers |
+| Views | `Product:Path`\Templates\\`Template:Name`\Views |
+| XML Schema Collections | `Product:Path`\Templates\\`Template:Name`\XMLSchemaCollections |
 
 ## Export Notes
-- **product.json**: Will be created for the first cast to a given product path. Will have new templates added to the TemplateOrder. You should tweak any properties such as the ValidationScript to suit your actual needs.
+- **product.json**: Will be created for the first cast to a given product path. New templates will be added to the TemplateOrder. You should tweak any properties such as the ValidationScript to suit your actual needs.
 - **template.json**: Will be created for the first cast to a given template path. You should tweak any properties such as the DatabaseIdentificationScript and VersionStampScript to suit your actual needs.
 
 ## Best Practices
