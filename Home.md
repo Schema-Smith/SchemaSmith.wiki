@@ -58,7 +58,7 @@ Use SchemaSmithy to:
 
 ---
 
-Download the latest binaries
+## Download the latest binaries
 
 | Product | Platform |
 | --- | --- |
