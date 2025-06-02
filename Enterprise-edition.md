@@ -50,7 +50,7 @@ The enterprise edition allows you to:
 > [!IMPORTANT]
 > If a token is defined in both the product and template, location closest to the script wins.  In other words, if there is script token being used with a stored procedure, the template token would be used.  If the token were being used with in the product validation script, the product one would be used.
 
-### Query tokens
+### Query tokens (Enterprise ONLY)
 
 Query tokens can be defined like regular script tokens within either the product or template definition.  They have a special prefix `<*Query*>` in the value of the token to denote this type.  The sql query is executed for each database in the template, or once for a product and the first column from the resultset is collected with each row becoming a line in the string that is replaced.  
 
@@ -71,7 +71,7 @@ master
 tempdb
 ```
 
-### File tokens
+### File tokens (Enterprise ONLY)
 
 File tokens are similar to query tokens except that instead of query, a file is loaded into the value.  There are two types of file tokens, file and binary.  File has the prefix `<*File*>` and binary has `<*BinaryFile*>` in the value of the token to denote its type.  
 
@@ -87,6 +87,24 @@ For the following example:
 ```
 
 You could have json file content loaded in to the MyTableData token so that in a later script you could insert it into a table.  Likewise for binary content, you can have a file loaded so you could register an assembly or insert an image into a table.
+
+### QueryFile tokens (Enterprise ONLY)
+This is a hybrid of the file and query tokens. The content of the file is loaded and then executed as a query and the results are stored in the token just like a Query token would be. This allows taking more complex queries and putting them into a .sql file for easier editing with syntax highlighting. A Query File has the prefix `<*QueryFile*>`
+
+For the following example:
+
+```json
+{
+    "ScriptTokens": {
+        "MyGeneratedCode": "<*QueryFile*>Query Files/Generate select list for latest column definition.sql"
+    }
+}
+```
+
+The script located in the indicated file is loaded and executed like a query token to produce the output that will be added in place of the token. 
+
+> [!TIP]
+> The scripts in both `Query` and `QueryFile` tokens can use non-query script tokens which will be resolved prior to executing the script to generate the token value.
 
 ### Customizable Product and Template script folders
 
