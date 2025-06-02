@@ -8,8 +8,9 @@
 ||[Custom property support](#custom-property-support)|
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
-||[Query tokens](#query-tokens)|
-||[File tokens](#file-tokens)|
+||[Query tokens](#query-tokens-enterprise-only)|
+||[File tokens](#file-tokens-enterprise-only)|
+||[Query File tokens](#query-file-tokens-enterprise-only)|
 ||[Customizable Product and Template script folders](#customizable-product-and-template-script-folders)|
 ||[Secondary Server Support](#secondary-server-support)|
 ||Support for [index only table quenches](#index-only-table-quenches)|
@@ -88,7 +89,8 @@ For the following example:
 
 You could have json file content loaded in to the MyTableData token so that in a later script you could insert it into a table.  Likewise for binary content, you can have a file loaded so you could register an assembly or insert an image into a table.
 
-### QueryFile tokens (Enterprise ONLY)
+### Query File tokens (Enterprise ONLY)
+
 This is a hybrid of the file and query tokens. The content of the file is loaded and then executed as a query and the results are stored in the token just like a Query token would be. This allows taking more complex queries and putting them into a .sql file for easier editing with syntax highlighting. A Query File has the prefix `<*QueryFile*>`
 
 For the following example:
