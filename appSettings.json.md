@@ -2,7 +2,7 @@
 
 | Setting | Value |
 | :--- | :--- |
-| SchemaPackagePath | The path to the root of the product repository/package.  SchemaQuench requires the repository to be placed in a location where the files can be loaded by the executable. |
+| SchemaPackagePath | The path to the root of the product repository/package.  SchemaQuench requires the repository to be placed in a location where the files can be loaded by the executable. The location will contain the product.json and the folders for templates and other files. |
 | Target:Server | The server to quench |
 | Target:User | The sql user to authenticate as.  Leave blank for windows authentication. |
 | Target:Password | The sql user password.  Leave blank for windows authentication. |
