@@ -171,5 +171,5 @@ The new Template.json is identical to the first except for the script token used
 You should now have a fully exported product that is ready to be quenched against a server of your choosing. 
 
 > [!IMPORTANT] 
-> SchemaQuench is not intended to create missing databases, only to make the schema consistent for existing ones. You could create an empty database, assuming your DatabaseIdentificationScript was simple enough to detect it, and SchemaQuench would create all the objects for you.
+> SchemaQuench is not intended to create missing databases, only to make the schema consistent for existing ones. You could create an empty database, assuming your DatabaseIdentificationScript is written to detect it, and SchemaQuench would create all the objects for you.
 
