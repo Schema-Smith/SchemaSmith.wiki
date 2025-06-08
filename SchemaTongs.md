@@ -77,6 +77,7 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 ## Additional Resources
 
+- **SchemaTongs Walkthrough**: A [step-by-step](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaTongs-Example) guide for extracting the sample product.
 - **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaHammer) for your metadata.
 - **SchemaQuench**: Learn how to [quench](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaQuench) your databases.
 - **Configuration Settings Reference**: Explore the [configuration options](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/appSettings.json) available in `appSettings.json`.
