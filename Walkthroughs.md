@@ -1,1 +1,0 @@
-[SchemaTongs Walkthrough](./SchemaTongs-Walkthrough)

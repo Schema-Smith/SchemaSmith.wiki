@@ -1,0 +1,10 @@
+
+## Walkthroughs with the test product
+| Tool                           | Role                                                                                     |
+| ------------------------------ | ---------------------------------------------------------------------------------------- |
+| [SchemaTongs](./SchemaTongs-Walkthrough)   | Extracts schema metadata from SQL Server.                                                |
+| [SchemaQuench](./SchemaQuench-Walkthrough) | Applies metadata to target servers with precision.                                       |
+
+## Repository of Sample Databases
+
+[Examples of databases](https://github.com/Schema-Smith/SchemaSmithDemos/blob/main/README.md) extracted with `SchemaTongs` showing many of the available features.
