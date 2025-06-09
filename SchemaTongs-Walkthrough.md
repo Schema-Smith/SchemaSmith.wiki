@@ -14,7 +14,7 @@ This example involves two databases both extracted as part of a single test prod
 
 ### Initial Setup
 
-Install SchemaTongs and configure the `AppSettings.json` file with the server, login details, and the first database to extract. Specify the directory for the new product and the names for the Product and Template. Renaming a template later is possible but cumbersome, as it affects both the template file and folder, as well as the product file. Below is an example of the edited `AppSettings.json`:
+[Install SchemaTongs](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest) and configure the `AppSettings.json` file with the server, login details, and the first database to extract. Specify the directory for the new product and the names for the Product and Template. Renaming a template later is possible but cumbersome, as it affects both the template file and folder, as well as the product file. Below is an example of the edited `AppSettings.json`:
 
 ```json
 {
