@@ -19,7 +19,7 @@ Install SchemaTongs and configure the `AppSettings.json` file with the server, l
   "Source": {
     "Server": ", 1440",
     "User": "TestUser",
-    "Password": "*********+*+*+*+*+*+*+*+*+*",
+    "Password": "******************",
     "Database": "TestMain"
   },
   "Product": {
@@ -111,7 +111,7 @@ Update the `AppSettings.json` to point to the second database and run `SchemaTon
   "Source": {
     "Server": ", 1440",
     "User": "TestUser",
-    "Password": "*********+*+*+*+*+*+*+*+*+*",
+    "Password": "******************",
     "Database": "TestSecondary"
   },
   "Product": {
