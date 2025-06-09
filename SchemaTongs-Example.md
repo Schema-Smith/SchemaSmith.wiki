@@ -104,7 +104,7 @@ The template has a `DatabaseIdentificationScript` which defaults to look for the
 
 ### Second Extraction
 
-Update the `AppSettings.json` to point to the second database and run `SchemaTongs` a second time, with a new template name but the same production location.
+Update the `AppSettings.json` to point to the second database and run `SchemaTongs` a second time, with a new template name but the same production location.  The below snippet is showing just the keys that should be updated.
 
 ```json
 {
