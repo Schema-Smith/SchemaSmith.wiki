@@ -109,31 +109,14 @@ Update the `AppSettings.json` to point to the second database and run `SchemaTon
 ```json
 {
   "Source": {
-    "Server": ", 1440",
-    "User": "TestUser",
-    "Password": "******************",
+...
     "Database": "TestSecondary"
   },
-  "Product": {
-    "Path": "C:/Temp/Tutorial/TestProduct",
-    "Name": "TestProduct"
-  },
+...
   "Template": {
     "Name": "TestSecondary"
   },
-  "ShouldCast": {
-    "Tables": true,
-    "Schemas": true,
-    "UserDefinedTypes": true,
-    "UserDefinedFunctions": true,
-    "Views": true,
-    "StoredProcedures": true,
-    "TableTriggers": true,
-    "Catalogs": true,
-    "StopLists": true,
-    "DDLTriggers": true,
-    "XMLSchemaCollections": true
-  }
+...
 }
 ```
 
