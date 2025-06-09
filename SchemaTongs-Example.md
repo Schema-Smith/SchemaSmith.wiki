@@ -8,6 +8,8 @@ To begin, ensure access to a running Microsoft SQL Server with an existing datab
 
 This example involves two databases both extracted as part of a single test product.
 
+[Test Product Creation Script](https://SchemaSmith.com/images/wiki/schematongs/create-test-product.sql)
+
 ![SSMS Screenshot](https://SchemaSmith.com/images/wiki/schematongs/ssms-1.png)
 
 ### Initial Setup
