@@ -23,5 +23,59 @@ To begin, ensure access to a running Microsoft SQL Server with the test product 
 }
 ``` 
 
-## Run SchemaQuench and see that nothing has changed
+## Make some changes
+
+Navigate to `C:\Temp\Tutorial\TestProduct\Templates\TestMain\Tables` and edit `dbo.TestTable.json` adding a column like:
+```json
+{
+...
+  "Columns": [
+    {
+      "Name": "[MyNewColumn]",
+      "DataType": "INT",
+      "Nullable": false,
+      "Default": "42"   
+    },
+    {
+      "Name": "[DateCreated]",
+      "DataType": "DATETIME",
+      "Nullable": true,
+      "Persisted": false,
+      "Sparse": false,
+      "Collation": "",
+      "DataMaskFunction": ""
+    },
+,,,  
+}
+```
+
+We will also create a new stored procedure.  Navigate to `C:\Temp\Tutorial\TestProduct\Templates\TestSecondary\Procedures` and create the file `dbo.MyProcedure.sql` containing the following text:
+
+```sql
+CREATE OR ALTER PROCEDURE dbo.MyProcedure
+AS
+BEGIN 
+    SELECT 42
+END
+```
+
+## Run SchemaQuench and verify your change
+
+This is a console application so it is recommended that you run from a command prompt and the need to create directories may require the command prompt to be opened in Administrator mode.  
+
+The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. You should see something like the following to see that the changes occurred:
+
+```bash
+...
+2025-06-09 14:38:46,765 - [TestMain]       Add New Physical Columns
+2025-06-09 14:38:46,765 - [TestMain]         Adding new columns to [dbo].[TestTable] ([MyNewColumn])
+2025-06-09 14:38:46,769 - [TestMain]       Detect Default Changes
+...
+2025-06-09 14:38:47,625 - [TestSecondary]   Quenching object scripts
+2025-06-09 14:38:47,625 - [TestSecondary]     Quenching /Users/robertrehberg/src/TestProduct/Templates/TestSecondary/Procedures/dbo.MyProcedure.sql
+2025-06-09 14:38:47,626 - [TestSecondary]   Quenching tables
+...
+2025-06-09 14:38:47,714 - [TestSecondary] Successfully Quenched
+2025-06-09 14:38:47,714 - Completed quench of TestProduct
+```
 
