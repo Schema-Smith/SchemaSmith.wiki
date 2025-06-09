@@ -54,7 +54,7 @@ Use SchemaSmithy to:
 - [Script Tokens](./Script-Tokens)
 - [Migration Scripts](./Migration-Scripts)
 - [Enterprise Features](./Enterprise-edition)
-- [Product Demos](https://github.com/Schema-Smith/SchemaSmithDemos)
+- [Tutorials](./Tutorials)
 
 ---
 
