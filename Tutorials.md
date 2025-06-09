@@ -7,4 +7,4 @@
 
 ## Repository of Sample Databases
 
-[Examples of databases](https://github.com/Schema-Smith/SchemaSmithDemos/blob/main/README.md) extracted with `SchemaTongs` showing many of the available features.
+[Examples of databases](https://github.com/Schema-Smith/SchemaSmithDemos/blob/main/README.md) extracted with `SchemaTongs` showing many of the available features.  The samples are all easily testable via Docker Compose.
