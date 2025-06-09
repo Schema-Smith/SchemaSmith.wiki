@@ -81,5 +81,5 @@ The tool will output progress to the console window. You should see something li
 
 If you run `SchemaQuench` again without any changes, you should not see the Adding new columns message, however you will continue to see the quenching of the stored procedure as sql scripts are always applied.
 
-> !IMPORTANT
+> [!IMPORTANT]
 > All sql scripts must be idempotent or subsequent runs will fail.
