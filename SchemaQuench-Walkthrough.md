@@ -59,11 +59,11 @@ BEGIN
 END
 ```
 
-## Run SchemaQuench and verify your change
+## Run SchemaQuench and verify your changes
 
-This is a console application so it is recommended that you run from a command prompt and the need to create directories may require the command prompt to be opened in Administrator mode.  
+This is a console application so it is recommended that you run from a command prompt.  The need to create directories may require the command prompt to be opened in Administrator mode.  
 
-The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. You should see something like the following to see that the changes occurred:
+The tool will output progress to the console window. You should see something like the following to see that the changes occurred:
 
 ```bash
 ...
@@ -79,3 +79,7 @@ The tool will output progress to the console window and also generate log files 
 2025-06-09 14:38:47,714 - Completed quench of TestProduct
 ```
 
+If you run `SchemaQuench` again without any changes, you should not see the Adding new columns message, however you will continue to see the quenching of the stored procedure as sql scripts are always applied.
+
+> !IMPORTANT
+> All sql scripts must be idempotent or subsequent runs will fail.
