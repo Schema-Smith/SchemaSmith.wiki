@@ -66,9 +66,13 @@ Use SchemaSmithy to:
 | | [Framework 4.8.1 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaTongs-net481.msi) |
 | | [.Net Core 9.0 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaTongs-net9.0.zip) |
 | | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaTongs-net481.zip) |
+| | `choco install schematongs-dotnetcore9` |
+| | `choco install schematongs-netfx481` |
 | SchemaQuench | [.Net Core 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaQuench-net9.0.msi) |
 | | [Framework 4.8.1 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaQuench-net481.msi) |
 | | [.Net Core 9.0 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaQuench-net9.0.zip) |
 | | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaQuench-net481.zip) |
+| | `choco install schemaquench-dotnetcore9` |
+| | `choco install schemaquench-netfx481` |
 | SchemaHammer | [Demo .Net Core Windows 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaHammer-Demo.msi) |
 
