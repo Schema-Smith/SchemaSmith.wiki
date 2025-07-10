@@ -7,6 +7,7 @@ For example:
 * Stored procedures
 * Triggers
 * Views
+
 All of these objects can be created or altered without worrying about state.
 
 Tables are where things get tricky. You could [[define a table|Defining Tables]] as a create script but as soon as you start entering data, things get complicated. For any change after the initial roll out, you have to determine how to alter the table to bring it to the desired state.
