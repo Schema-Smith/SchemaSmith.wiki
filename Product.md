@@ -5,7 +5,7 @@ A `product` is the entry point for describing if the server you are targeting is
 An example from the [Test Product](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/TestProducts/ValidProduct/Product.json)
 ```json
 {
-    "Name": "TestProduct",
+    "Name": "ValidProduct",
     "ValidationScript": "SELECT CAST(CASE WHEN EXISTS(SELECT * FROM master.dbo.sysdatabases WHERE [name] = '{{MainDB}}') THEN 1 ELSE 0 END AS BIT)",
     "TemplateOrder": [
         "Main",
@@ -16,8 +16,7 @@ An example from the [Test Product](https://github.com/Schema-Smith/SchemaSmithyF
         "SecondaryDB": "TestSecondary",
         "MainDB": "TestMain",
         "ReleaseVersion": "1.0.0"
-    },
-    "DropUnknownIndexes": false
+    }
 }
 ```
 
