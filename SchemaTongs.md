@@ -42,7 +42,7 @@ Follow these steps to get started with SchemaQuench:
 |ShouldCast:XMLSchemaCollections | Indicates whether XML Schema Collections should be included in the current export. Defaults to true. |
 
 2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  
-3. **Shape your metadata**: Move on to editing your metadata with [[SchemaHammer]] or your favorite text editor.
+3. **Shape your metadata**: Move on to editing your metadata with [SchemaHammer](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) or your favorite text editor.
 
 The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`.
 
@@ -78,7 +78,6 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 ## Additional Resources
 
 - **SchemaTongs Walkthrough**: A [step-by-step](./SchemaTongs-Walkthrough) guide for extracting the sample product.
-- **SchemaHammer**: An [IDE](./SchemaHammer) for your metadata.
 - **SchemaQuench**: Learn how to [quench](./SchemaQuench) your databases.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **Product Definition Guide**: Understand how to [structure your metadata](./Product) into products.
