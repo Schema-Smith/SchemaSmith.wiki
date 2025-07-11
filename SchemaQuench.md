@@ -40,9 +40,10 @@ Follow these steps to get started with SchemaQuench:
 
 ## Additional Resources
 
-- **SchemaTongs**: How to [cast](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaTongs) your metadata.
-- **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/SchemaHammer) for your metadata.
-- **Configuration Settings Reference**: Explore the [configuration options](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/appSettings.json) available in `appSettings.json`.
-- **Product Definition Guide**: Understand how to [structure your metadata](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Product) into products.
-- **Template Creation Tutorial**: Discover how to [create templates](https://github.com/Schema-Smith/SchemaSmithyFree/wiki/Template) for different environments.
-- **Product Demos**: Known sample databases converted to our [metadata format](https://github.com/Schema-Smith/SchemaSmithDemos).
+- **SchemaQuench Walkthrough**: A [step-by-step](./SchemaQuench-Walkthrough) guide for quenching the sample product.
+- **SchemaTongs**: How to [cast](./SchemaTongs) your metadata.
+- **SchemaHammer**: An [IDE](./SchemaHammer) for your metadata.
+- **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
+- **Product Definition Guide**: Understand how to [structure your metadata](./Product) into products.
+- **Template Creation Tutorial**: Discover how to [create templates](./Template) for different environments.
+- **Product Demos**: Known sample databases converted to our [metadata format](./SchemaSmithDemos).
