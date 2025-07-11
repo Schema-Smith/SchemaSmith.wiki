@@ -79,6 +79,7 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 - **SchemaTongs Walkthrough**: A [step-by-step](./SchemaTongs-Walkthrough) guide for extracting the sample product.
 - **SchemaQuench**: Learn how to [quench](./SchemaQuench) your databases.
+- **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **Product Definition Guide**: Understand how to [structure your metadata](./Product) into products.
 - **Template Creation Tutorial**: Discover how to [create templates](./Template) for different environments.
