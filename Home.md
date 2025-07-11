@@ -21,7 +21,7 @@ Instead of fragile migration scripts and guesswork, SchemaSmithy gives you:
 | Tool                           | Role                                                                                     |
 | ------------------------------ | ---------------------------------------------------------------------------------------- |
 | [SchemaTongs](./SchemaTongs)   | Extracts schema metadata from SQL Server.                                                |
-| [SchemaHammer](./SchemaHammer) | Edit and refactor metadata in a structured UI (available in the [Enterprise Edition](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki)). |
+| SchemaHammer | Edit and refactor metadata in a structured UI (available in the [Enterprise Edition](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki)). |
 | [SchemaQuench](./SchemaQuench) | Applies metadata to target servers with precision.                                       |
 
 ---
