@@ -24,5 +24,3 @@ You could refer to the ReleaseVersion in your [[template]] definition to insert 
 
 > [!TIP]
 > Product level script tokens can be overridden via [[appSettings or environment variables|appSettings.json]].
-
-The [[enterprise edition]] of SchemaQuench expands on this concept and adds several powerful features with the addition of [[query|Enterprise-edition#query-tokens]] and [[file|Enterprise-edition#file-tokens]] tokens, as well as greatly expanding where tokens can be used.
