@@ -42,7 +42,7 @@ Follow these steps to get started with SchemaQuench:
 
 - **SchemaQuench Walkthrough**: A [step-by-step](./SchemaQuench-Walkthrough) guide for quenching the sample product.
 - **SchemaTongs**: How to [cast](./SchemaTongs) your metadata.
-- **SchemaHammer**: An [IDE](./SchemaHammer) for your metadata.
+- **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **Product Definition Guide**: Understand how to [structure your metadata](./Product) into products.
 - **Template Creation Tutorial**: Discover how to [create templates](./Template) for different environments.
