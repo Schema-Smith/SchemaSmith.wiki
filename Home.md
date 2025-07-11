@@ -48,13 +48,14 @@ Use SchemaSmithy to:
 
 ## Additional Resources
 
-- [Defining Tables](./Defining-Tables)
-- [Metadata](./Metadata)
+- [[Defining Tables]]
+- [[Metadata]]
 - [Product Structure](./Examining-The-Product-Repository-Structure)
-- [Templates](./Template)
-- [Script Tokens](./Script-Tokens)
-- [Migration Scripts](./Migration-Scripts)
-- [Tutorials](./Tutorials)
+- [[Product]]
+- [[Template]]
+- [[Script Tokens]]
+- [[Migration Scripts]]
+- [[Tutorials]]
 
 ---
 
