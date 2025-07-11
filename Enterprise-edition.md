@@ -4,7 +4,6 @@
 | - | - |
 |SchemaQuench||
 ||[Additional appSettings.json settings](#additional-appSettingsjson-settings)|
-||[Json validation of schema files](#json-validation-of-schema-files)|
 ||[Custom property support](#custom-property-support)|
 ||[Threaded database updates](#threaded-database-updates)|
 ||[Script tokens](#script-tokens) supported in all scripts|
@@ -17,6 +16,7 @@
 ||[Hooks for custom table drop and restore processes](#hooks-for-custom-table-drop-and-restore-processes)|
 |SchemaHammer||
 ||UI for maintaining, refactoring and applying metadata in development|
+||[Json validation of schema files](#json-validation-of-schema-files)|
 
 ### Additional appSettings.json settings
 
