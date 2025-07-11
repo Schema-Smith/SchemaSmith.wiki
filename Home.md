@@ -2,7 +2,7 @@
 
 **Shape. Strengthen. Succeed.**
 
-SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL Server schema** like source code—so your database can be versioned, automated, and deployed just like the rest of your tech stack.  For those who want to jump right in, see our [tutorial page](./Tutorials). And be sure to visit our [YouTube channel](https://www.youtube.com/@SchemaSmith) for videos to help you learn more.
+SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL Server schema** like source code—so your database can be versioned, automated, and deployed just like the rest of your tech stack.  For those who want to jump right in, see our [tutorial page](./Tutorials) or visit our [YouTube channel](https://www.youtube.com/@SchemaSmith) to help you learn more.
 
 
 ## Why SchemaSmithy?
@@ -54,8 +54,6 @@ Use SchemaSmithy to:
 - [Templates](./Template)
 - [Script Tokens](./Script-Tokens)
 - [Migration Scripts](./Migration-Scripts)
-- [Enterprise Features](./Enterprise-edition)
-- [Enterprise Demos](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki)
 - [Tutorials](./Tutorials)
 
 ---
@@ -76,5 +74,5 @@ Use SchemaSmithy to:
 | | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaQuench-net481.zip) |
 | | `choco install schemaquench-dotnetcore9` |
 | | `choco install schemaquench-netfx481` |
-| SchemaHammer | [Demo .Net Core Windows 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/releases/latest/download/SchemaHammer-net9.0-windows-Demo.zip) |
+| SchemaHammer Demo| [.Net Core Windows 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/releases/latest/download/SchemaHammer-net9.0-windows-Demo.zip) |
 
