@@ -1,9 +1,9 @@
 # [[SchemaTongs]] - The first step is to extract your existing structure into files ready for source control using SchemaTongs
 * Choose your "gold copy" and extract it to create an initial product.
-* It is a good idea to extract existing databases one by one and use a tool such as BeyondCompare to get a clear picture of drift and to understand what changes will occur when this new template is used to "true up" each one. You may find changes that you want to add to or remove from your template during this comparison process.
+* It is a good idea to extract existing databases one by one and use a tool such as BeyondCompare to get a clear picture of drift and to understand what changes will occur when this new [[template]] is used to "true up" each one. You may find changes that you want to add to or remove from your `template` during this comparison process.
 * Assess the impact of the required changes. You may need to modify code for views or stored procedures in some way to account for environmental differences. Synonyms can be helpful if you have inconsistent naming conventions across servers.
 * Consider the time to add or modify indexes and other potentially long running impacts. Consider data cleanup for missing unique indexes or foreign key constraints to ensure the data is in a safe state to apply them. You may need to roll out this new process in "layers" or digestible pieces if the time will exceed allowable maintenance windows.
-* Add any needed migration scripts to validate the data cleanup and perform a final cleaning at the time of update to deal with any bad data that might have been introduced between a manual cleanup and the eventual application of the missing constraints or indexes
+* Add any needed [[migration scripts]] to validate the data cleanup and perform a final cleaning at the time of update to deal with any bad data that might have been introduced between a manual cleanup and the eventual application of the missing constraints or indexes
 * The end goal is to repair and eliminate drift but you can't craft a sword with a single hammer blow. If you attempt to rush a complicated forge you might snap the metal and ruin the whole piece. We allow starting small and adding new objects over time. You don't have to fix the entire DB at once.
 * The intent is that each type of database becomes a template and all databases of that template will be brought into alignment.
 
@@ -11,7 +11,7 @@
 * From this point your schema changes will be very easy to see and track via source control just like your other source code.
 * Socialize this new process and have people begin making changes here rather than your previous location. 
 * It is very strongly recommended to start out with gatekeepers (ie. codeowners in git) who must approve the PRs to ensure that the new repository is being used correctly. Especially in the beginning you might need both old and new as you migrate to this new approach and slowly clean up the drift. You need the same group approving both old and new repositories to ensure changes are checked into the correct location.
-* You can create a separate repository or you can simply add these files in a folder under your product repository to make the code and metadata commits atomic and connected. The organization of this content and how it applies to your releases is totally up to your process.
+* You can create a separate repository or you can simply add these files in a folder under your [[product]] repository to make the code and metadata commits atomic and connected. The organization of this content and how it applies to your releases is totally up to your process.
 
 # [[SchemaQuench]] - Now that you have your structure under source control it's time to begin applying the changes with SchemaQuench
 * Use the product validation script to ensure you will only apply to the correct server(s)
