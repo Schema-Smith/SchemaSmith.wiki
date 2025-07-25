@@ -1,6 +1,6 @@
 ## [[SchemaTongs]] 
 ### The first step is to extract your existing structure into files ready for source control
-* See the [[SchemaTongs Walkthrough]] to help you get started with the tool.
+See the [[SchemaTongs Walkthrough]] to help you get started with the tool.
 * Choose the database that should be the "gold copy" and extract it to create an initial product.
 * Extract existing databases one by one and use a text comparison tool, such as BeyondCompare, to get a clear picture of the drift between databases.  Understanding what kind of changes will occur when this new [[template]] is used to "true up" each one is critical. You may find changes that you want to add to or remove from your `template` during this comparison process.
 * Assess the impact of the changes. You may need to modify code for views or stored procedures in some way to account for environmental differences. Synonyms can be helpful if you have inconsistent naming conventions across servers.
@@ -18,7 +18,7 @@
 
 ## [[SchemaQuench]] 
 ### Now it is time to begin applying changes 
-* See the [[SchemaQuench Walkthrough]] to help you get started with the tool.
+See the [[SchemaQuench Walkthrough]] to help you get started with the tool.
 * Use the [product validation script](./Product) to ensure you will only apply to the correct server(s).
 * Use the [database identification script](./Template) for each template to find all databases of the given type.
 * Both the product and template definitions include the ability to stamp and validate a version. Use these scripts to validate that you are not unintentionally applying an older version.
