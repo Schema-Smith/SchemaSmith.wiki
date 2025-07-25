@@ -1,3 +1,4 @@
+Check out [[Getting Started]] to help you understand the process of getting your existing scheme ready for source control and deployment.
 
 ## Walkthroughs with the test product
 | Tool                           | Role                                                                                     |
