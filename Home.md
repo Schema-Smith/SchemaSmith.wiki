@@ -2,7 +2,7 @@
 
 **Shape. Strengthen. Succeed.**
 
-SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL Server schema** like source code—so your database can be versioned, automated, and deployed just like the rest of your tech stack.  For those who want to jump right in, see our [tutorial page](./Tutorials) or visit our [YouTube channel](https://www.youtube.com/@SchemaSmith) to help you learn more.
+SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL Server schema** like source code—so your database can be versioned, automated, and deployed just like the rest of your tech stack.  For those who want to jump right in, see our [Getting Started] page or visit our [YouTube channel](https://www.youtube.com/@SchemaSmith) to help you learn more.
 
 
 ## Why SchemaSmithy?
