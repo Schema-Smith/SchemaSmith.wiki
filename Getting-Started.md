@@ -8,7 +8,7 @@
 * The intent is that each type of database becomes a template and all databases of that template will be brought into alignment.
 
 # Source Control - Now that you have your template defined you want to get it under source control
-* From this point your schema changes will be very easy to see and track via source control just like your other source code.
+* From this point your schema changes will be very easy to see and track via source control just like your other source code. See [[Examining The Product Repository Structure]] for information on how the files will be laid out on disk.
 * Socialize this new process and have people begin making changes here rather than your previous location. 
 * It is very strongly recommended to start out with gatekeepers (ie. codeowners in git) who must approve the PRs to ensure that the new repository is being used correctly. Especially in the beginning you might need both old and new as you migrate to this new approach and slowly clean up the drift. You need the same group approving both old and new repositories to ensure changes are checked into the correct location.
 * You can create a separate repository or you can simply add these files in a folder under your [[product]] repository to make the code and metadata commits atomic and connected. The organization of this content and how it applies to your releases is totally up to your process.
