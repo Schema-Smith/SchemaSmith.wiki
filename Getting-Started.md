@@ -7,7 +7,7 @@
 * The end goal is to repair and eliminate drift but you can't craft a sword with a single hammer blow. If you attempt to rush a complicated forge you might snap the metal and ruin the whole piece. We allow starting small and adding new objects over time. You don't have to fix the entire DB at once.
 * The intent is that each type of database becomes a template and all databases of that template will be brought into alignment.
 
-# Source Control - Now that you have your template defined, you'll want to get it under source control
+# Source Control - Now that you have your product defined, you'll want to get it under source control
 * From this point your schema changes will be very easy to see and track via source control just like your other source code. See [[Examining The Product Repository Structure]] for information on how the files will be laid out on disk.
 * Socialize this new process and have people begin making changes here rather than your previous location. 
 * It is very strongly recommended to start out with gatekeepers (ie. codeowners in git) who must approve the PRs to ensure that the new repository is being used correctly. Especially in the beginning you might need both old and new as you migrate to this new approach and slowly clean up the drift. You need the same group approving both old and new repositories to ensure changes are checked into the correct location.
