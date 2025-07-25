@@ -1,5 +1,6 @@
 ## [[SchemaTongs]] 
 ### The first step is to extract your existing structure into files ready for source control
+* See the [[SchemaTongs Walkthrough]] to help you get started with the tool.
 * Choose the database that should be the "gold copy" and extract it to create an initial product.
 * Extract existing databases one by one and use a text comparison tool, such as BeyondCompare, to get a clear picture of the drift between databases.  Understanding what kind of changes will occur when this new [[template]] is used to "true up" each one is critical. You may find changes that you want to add to or remove from your `template` during this comparison process.
 * Assess the impact of the changes. You may need to modify code for views or stored procedures in some way to account for environmental differences. Synonyms can be helpful if you have inconsistent naming conventions across servers.
@@ -17,12 +18,18 @@
 
 ## [[SchemaQuench]] 
 ### Now it is time to begin applying changes 
+* See the [[SchemaQuench Walkthrough]] to help you get started with the tool.
 * Use the [product validation script](./Product) to ensure you will only apply to the correct server(s).
 * Use the [database identification script](./Template) for each template to find all databases of the given type.
 * Both the product and template definitions include the ability to stamp and validate a version. Use these scripts to validate that you are not unintentionally applying an older version.
-* Deployment can easily be automated. Deliver the command line application and the contents of your product folders, [set up the config](./appSettings.json) to point to the product location (`SchemaPackagePath`) and execute the application to apply the update. There is no requirement to run directly from the server being updated, that is up to your own preferences and requirements for access.
+* Deployment can easily be automated. 
+  - Deliver the command line application and the contents of your product folders
+  - [Set up the config](./appSettings.json) to point to the product location (`SchemaPackagePath`) 
+  - Execute the application to apply the update. 
+* There is no requirement to run directly from the server being updated, that is up to your own preferences and requirements for access.
 * This deployment should become part of your CI/CD process.
-* Continue to add missing pieces over time until your "true up" is completed.  Finally, eliminate any legacy deployment process to keep everything under a single source of truth in source control for simple and efficient change tracking.
+* Continue to add missing pieces over time until your "true up" is completed. 
+* Eliminate any legacy deployment process to keep everything under a single source of truth in source control for simple and efficient change tracking.
 
 ## Additional Considerations
 * Add migration scripts for seed data. This can be either a one time add or an ongoing delivery that ensures all expected data for a given table is present and up to date. Having these scripts can allow you to set up new environments or databases in an automated fashion when needed.
