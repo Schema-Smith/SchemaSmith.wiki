@@ -41,10 +41,11 @@ Follow these steps to get started with SchemaQuench:
 
 ## Additional Resources
 
-- **SchemaQuench Walkthrough**: A [step-by-step](./SchemaQuench-Walkthrough) guide for quenching the sample product.
-- **SchemaTongs**: How to [cast](./SchemaTongs) your metadata.
+- **[[SchemaQuench Walkthrough]]**: A step-by-step guide for quenching the sample product.
+- **[[SchemaTongs]]**: How to cast your metadata.
 - **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **[[DataTongs]]**: How to cast your seed data.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
-- **Product Definition Guide**: Understand how to [structure your metadata](./Product) into products.
-- **Template Creation Tutorial**: Discover how to [create templates](./Template) for different environments.
+- **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
+- **[[Template]] Creation Tutorial**: Discover how to create templates for different environments.
 - **Product Demos**: Known sample databases converted to our [metadata format](./SchemaSmithDemos).
