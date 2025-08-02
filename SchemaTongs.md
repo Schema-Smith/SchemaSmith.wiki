@@ -9,6 +9,7 @@ Simply point the application at each of your databases and everything within the
 graph LR
     A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
     B --> C[SchemaQuench: Apply Metadata to Target Server]
+    C --> D[DataTongs: Extract Seed Data]
 
     classDef tool fill:#1e2a38,stroke:#4fc3f7,stroke-width:2px,color:#ffffff;
     class A tool;
@@ -77,10 +78,11 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 ## Additional Resources
 
-- **SchemaTongs Walkthrough**: A [step-by-step](./SchemaTongs-Walkthrough) guide for extracting the sample product.
-- **SchemaQuench**: Learn how to [quench](./SchemaQuench) your databases.
+- **[[SchemaTongs Walkthrough]]**: A step-by-step guide for extracting the sample product.
+- **[[SchemaQuench]]**: Learn how to quench your databases.
 - **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **[[DataTongs]]**: How to cast your seed data.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
-- **Product Definition Guide**: Understand how to [structure your metadata](./Product) into products.
-- **Template Creation Tutorial**: Discover how to [create templates](./Template) for different environments.
+- **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
+- **[[Template]] Creation Tutorial**: Discover how to create templates for different environments.
 - **Product Demos**: Known sample databases converted to our [metadata format](./SchemaSmithDemos).
