@@ -16,7 +16,7 @@ graph LR
 
 ## Quick Start Guide
 
-Follow these steps to get started with SchemaQuench:
+Follow these steps to get started with SchemaTongs:
 
 1. **Configure your `appSettings.json` file**:
 
