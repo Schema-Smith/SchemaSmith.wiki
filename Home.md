@@ -18,11 +18,12 @@ Instead of fragile migration scripts and guesswork, SchemaSmithy gives you:
 
 ## Core Components
 
-| Tool                           | Role                                                                                     |
-| ------------------------------ | ---------------------------------------------------------------------------------------- |
-| [SchemaTongs](./SchemaTongs)   | Extracts schema metadata from SQL Server.                                                |
-| SchemaHammer | Edit and refactor metadata in a structured UI (available in the [Enterprise Edition](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki)). |
-| [SchemaQuench](./SchemaQuench) | Applies metadata to target servers with precision.                                       |
+| Tool             | Role                                                                                     |
+| -----------------| ---------------------------------------------------------------------------------------- |
+| [[SchemaTongs]]  | Extracts schema metadata from SQL Server.                                                |
+| SchemaHammer     | Edit and refactor metadata in a structured UI (available in the [Enterprise Edition](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki)). |
+| [[SchemaQuench]] | Applies metadata to target servers with precision.                                       |
+| [[DataTongs]]    | Extracts data from SQL Server and generate scripts to simplify deploying your product seed data. |
 
 ---
 
