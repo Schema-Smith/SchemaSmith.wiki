@@ -76,5 +76,6 @@ Use SchemaSmithy to:
 | | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaQuench-net481.zip) |
 | | `choco install schemaquench-dotnetcore9` |
 | | `choco install schemaquench-netfx481` |
+| SchemaTongs | Coming Soon |
 | SchemaHammer Demo| [.Net Core Windows 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/releases/latest/download/SchemaHammer-net9.0-windows-Demo.zip) |
 
