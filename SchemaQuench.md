@@ -15,6 +15,7 @@ Traditional migration scripts track changes over time but can become cumbersome 
 graph LR
     A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
     B --> C[SchemaQuench: Apply Metadata to Target Server]
+    C --> D[DataTongs: Extract Seed Data]
 
     classDef tool fill:#1e2a38,stroke:#4fc3f7,stroke-width:2px,color:#ffffff;
     class C tool;
