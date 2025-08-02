@@ -28,6 +28,7 @@ Based on the [Test Product](https://github.com/Schema-Smith/SchemaSmithyFree/tre
     │   │   └── dbo.MyProcedure.sql
     │   ├── Triggers
     │   │   └── dbo.MyTrigger.sql
+    │   ├── TableData
     │   ├── Tables
     │   │   └── dbo.TestTable.json
     │   └── Template.json
@@ -44,6 +45,7 @@ Based on the [Test Product](https://github.com/Schema-Smith/SchemaSmithyFree/tre
         ├── Views
         ├── Procedures
         ├── Triggers
+        ├── TableData
         ├── Tables
         └── Template.json
 ```
