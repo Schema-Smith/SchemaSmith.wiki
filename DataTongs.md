@@ -28,10 +28,10 @@ Follow these steps to get started with DataTongs:
 | Source:Password        | The password to authenticate with.  Leave blank to use windows authentication. |
 | Source:Database        | The database to extract from. | 
 | OutputPath             | The path to write the generated scripts. |
-| Tables                 | Key value pairs of schema.table and the list of columns to match. Normally the PK or another unique index |
-| TableFilters           | Key value pairs of schema.table and the optional filter clause for selecting and/or deleting data |
-| ShouldCast:MergeUpdate | Indicates whether Tables should be included in the current export. Defaults to true. |
-| ShouldCast:MergeDelete | Indicates whether Schemas should be included in the current export. Defaults to true. |
+| Tables                 | Key value pairs of schema.table and the list of columns to match. Normally the PK or another unique index. |
+| TableFilters           | Key value pairs of schema.table and the optional filter clause for selecting and/or deleting data. |
+| ShouldCast:MergeUpdate | Indicates whether Tables should be included in the current export. Defaults to false. |
+| ShouldCast:MergeDelete | Indicates whether Schemas should be included in the current export. Defaults to false. |
 
 2. **Run DataTongs**: Execute DataTongs from the command line and tongs will begin the casting process.
 3. **Test and Deploy**: Test the scripts and then include them in the TableData folder under your template to make them part of your state based deployment process.
