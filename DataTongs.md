@@ -48,6 +48,7 @@ You can also use this tool to script out test data as well and then use the scri
 
 ## Additional Resources
 
+- **[[DataTongs Walkthrough]]**: A step-by-step guide for extracting data from a sample product.
 - **[[SchemaTongs]]**: Learn how to extract your schema to create your source control repository.
 - **[[SchemaQuench]]**: Learn how to quench your databases.
 - **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
