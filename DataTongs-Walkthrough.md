@@ -16,7 +16,7 @@ For this example I am using the AdventureWorks database populated with the test 
     "Source": {
         "Server": ".,1440",
         "User": "TestUser",
-        "Password": "aCa2d805-41E5@40c4!98e7#92F93zzxo176",
+        "Password": "*****************",
         "Database": "AdventureWorks"
     },
     "Tables": {
