@@ -48,7 +48,7 @@ The `ShouldCast` section is where you define whether your MERGE scripts will als
 
 This is a console application so it is recommended that you run from a command prompt and the need to create directories may require the command prompt to be opened in Administrator mode.
 
-The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. A successful run should look something like this with more detail depending on how many objects exist in your database.
+The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. A successful run should look something like this with more detail depending on how many tables you configured for extraction.
 
 ![Console output example](https://SchemaSmith.com/images/wiki/datatongs/console-output-1.png)
 
@@ -62,7 +62,7 @@ The progress log will contain the same text as the console window and gets backe
 
 The tool will output scripts for the table(s) specified in the `AppSettings.json` to the folder you specified in `OutputPath` like this:
 
-![Script output example](https://SchemaSmith.com/images/wiki/datatongs/script-output-1.png)
+![Script output example](https://SchemaSmith.com/images/wiki/datatongs/extract-filesystem-1.png)
 
 An example merge script would look like this:
 
