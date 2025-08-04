@@ -5,6 +5,7 @@ Check out [[Getting Started]] to help you understand the process of getting your
 | ------------------------------ | ---------------------------------------------------------------------------------------- |
 | [SchemaTongs](./SchemaTongs-Walkthrough)   | Extracts schema metadata from SQL Server.                                                |
 | [SchemaQuench](./SchemaQuench-Walkthrough) | Applies metadata to target servers with precision.                                       |
+| [DataTongs](./DataTongs-Walkthrough)   | Extracts data from SQL Server. Great for deploying seed data or capturing test data.         |
 
 ## Repository of Sample Databases
 
