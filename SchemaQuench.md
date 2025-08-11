@@ -43,7 +43,7 @@ Follow these steps to get started with SchemaQuench:
 
 - **[[SchemaQuench Walkthrough]]**: A step-by-step guide for quenching the sample product.
 - **[[SchemaTongs]]**: How to cast your metadata.
-- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for editing your metadata.
 - **[[DataTongs]]**: How to cast your seed data.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
