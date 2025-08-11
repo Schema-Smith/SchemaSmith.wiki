@@ -7,7 +7,7 @@ Simply point the application at each of your databases and everything within the
 ## Where SchemaTongs Fits
 ```mermaid
 graph LR
-    A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
+    A[SchemaTongs: Extract Metadata] --> B[Edit & Revise Metadata with any text editor]
     B --> C[SchemaQuench: Apply Metadata to Target Server]
     C --> D[DataTongs: Extract Seed Data]
 
@@ -43,7 +43,7 @@ Follow these steps to get started with SchemaTongs:
 |ShouldCast:XMLSchemaCollections | Indicates whether XML Schema Collections should be included in the current export. Defaults to true. |
 
 2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  
-3. **Shape your metadata**: Move on to editing your metadata with [SchemaHammer](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) or your favorite text editor.
+3. **Shape your metadata**: Move on to editing your metadata files using your favorite text editor.
 
 The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`.
 
@@ -80,7 +80,7 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 - **[[SchemaTongs Walkthrough]]**: A step-by-step guide for extracting the sample product.
 - **[[SchemaQuench]]**: Learn how to quench your databases.
-- **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for editing your metadata.
 - **[[DataTongs]]**: How to cast your seed data.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
