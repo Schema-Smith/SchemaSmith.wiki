@@ -7,7 +7,7 @@ Simply point the application at a database with the correct seed data to capture
 ## Where DataTongs Fits
 ```mermaid
 graph LR
-    A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
+    A[SchemaTongs: Extract Metadata] --> B[Edit & Revise Metadata with any text editor]
     B --> C[SchemaQuench: Apply Metadata to Target Server]
     C --> D[DataTongs: Extract Seed Data]
 
@@ -51,7 +51,7 @@ You can also use this tool to script out test data as well and then use the scri
 - **[[DataTongs Walkthrough]]**: A step-by-step guide for extracting data from a sample product.
 - **[[SchemaTongs]]**: Learn how to extract your schema to create your source control repository.
 - **[[SchemaQuench]]**: Learn how to quench your databases.
-- **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
 - **[[Template]] Creation Tutorial**: Discover how to create templates for different environments.
