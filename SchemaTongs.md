@@ -85,4 +85,4 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
 - **[[Template]] Creation Tutorial**: Discover how to create templates for different environments.
-- **Product Demos**: Known sample databases converted to our [metadata format](./SchemaSmithDemos).
+- **Product Demos**: Known sample databases converted to our [metadata format](https://github.com/Schema-Smith/SchemaSmithDemos).
