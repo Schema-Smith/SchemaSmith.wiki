@@ -13,7 +13,7 @@ Traditional migration scripts track changes over time but can become cumbersome 
 ## Where SchemaQuench Fits
 ```mermaid
 graph LR
-    A[SchemaTongs: Extract Metadata] --> B[SchemaHammer: Edit & Revise Metadata]
+    A[SchemaTongs: Extract Metadata] --> B[Edit & Revise Metadata with any text editor]
     B --> C[SchemaQuench: Apply Metadata to Target Server]
     C --> D[DataTongs: Extract Seed Data]
 
@@ -43,7 +43,7 @@ Follow these steps to get started with SchemaQuench:
 
 - **[[SchemaQuench Walkthrough]]**: A step-by-step guide for quenching the sample product.
 - **[[SchemaTongs]]**: How to cast your metadata.
-- **SchemaHammer**: An [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
 - **[[DataTongs]]**: How to cast your seed data.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
