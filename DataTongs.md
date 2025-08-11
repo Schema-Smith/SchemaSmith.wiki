@@ -51,7 +51,7 @@ You can also use this tool to script out test data as well and then use the scri
 - **[[DataTongs Walkthrough]]**: A step-by-step guide for extracting data from a sample product.
 - **[[SchemaTongs]]**: Learn how to extract your schema to create your source control repository.
 - **[[SchemaQuench]]**: Learn how to quench your databases.
-- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for your metadata.
+- **SchemaHammer**: An Enterprise only [IDE](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/wiki/SchemaHammer) for editing your metadata.
 - **Configuration Settings Reference**: Explore the [configuration options](./appSettings.json) available in `appSettings.json`.
 - **[[Product]] Definition Guide**: Understand how to structure your metadata into products.
 - **[[Template]] Creation Tutorial**: Discover how to create templates for different environments.
