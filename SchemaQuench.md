@@ -1,14 +1,11 @@
 ## Overview
-
-**SchemaQuench** is a state-based, opinionated database migration tool inspired by the principles of infrastructure-as-code tools like HashiCorp's Terraform. It enables you to define the desired end state of your SQL Server databases using metadata and applies these definitions to target servers, ensuring consistency and repeatability across environments. We refer to this process as **quenching**.
+**SchemaQuench** is a state-based, opinionated database migration tool inspired by infrastructure-as-code tools such as HashiCorp Terraform. It enables you to define the desired end state of your SQL Server databases using metadata, then applies these definitions to target servers, ensuring consistency and repeatability across environments. We refer to this process as **quenching**.
 
 ## Why Choose SchemaQuench?
-
-Traditional migration scripts track changes over time but can become cumbersome and error-prone, especially in complex environments. SchemaQuench offers a declarative approach, focusing on the desired final state rather than the sequence of changes. This methodology:
-
-- **Ensures Consistency**: Aligns your database schema with the defined metadata, reducing discrepancies between environments.
-- **Simplifies Version Control**: Treats database schema as code, facilitating easier tracking, reviewing, and auditing of changes.
-- **Enhances Automation**: Integrates seamlessly into CI/CD pipelines, promoting automated deployments.
+Traditional migration scripts, which track changes over time, can become cumbersome and error-prone, particularly in complex environments. SchemaQuench adopts a declarative approach: you specify your intended final state rather than managing change sequences. This offers several benefits:
+- **Consistency**: Ensures your database schema aligns with the defined metadata, reducing discrepancies across environments.
+- **Simplified Version Control**: Treats your database schema as code, making it easier to track, review, and audit changes.
+- **Enhanced Automation**: Seamlessly integrates into CI/CD pipelines for automated deployments.
 
 ## Where SchemaQuench Fits
 ```mermaid
@@ -22,28 +19,26 @@ graph LR
 ```
 
 ## Quick Start Guide
-
-Follow these steps to get started with SchemaQuench:
-
 1. **Extract Metadata with SchemaTongs**: Use SchemaTongs to cast your existing database schema into metadata files.
-2. **Configure Settings**: Set up your `appSettings.json` file to specify connection details, target environment, and other configuration settings.
-3. **Run SchemaQuench**: Execute SchemaQuench from the command line to apply your metadata to the target server.
+1. **Define Your Product**: Edit the `product.json` to include the correct server identification, version validation, and version stamping for your domain. Add any needed [[Script Tokens]]. Verify the `TemplateOrder` contains all your templates in the order they need to be quenched.
+1. **Define Your Templates**: Edit each `template.json` to find the correct database(s) to apply against, along with version validation and stamping scripts.
+1. **Configure Settings**: Set up `appSettings.json` to include connection details, target server, and additional configurations.
+1. **Run SchemaQuench**: Execute SchemaQuench from the command line to apply metadata to the target server.
 
 > [!TIP]
-> Start by defining a small subset of your database objects. Gradually expand as you gain confidence, ensuring that each step is manageable and verifiable.
+> Start with a small subset of database objects. As you grow in confidence, gradually expand—ensuring each step is manageable and verifiable.
 
 ## Best Practices
-
-- **Incremental Adoption**: Begin with non-critical objects to familiarize yourself with the tool's workflow.
-- **Version Control Integration**: Keep your metadata files under source control to track changes and collaborate effectively.
+- **Incremental Adoption**: Begin with non-critical objects to become familiar with the workflow.
+- **Version Control Integration**: Keep your metadata files under source control for effective collaboration and change tracking.
 - **Environment Segregation**: Use different configurations for development, staging, and production to prevent accidental deployments.
-- **Regular Validation**: Periodically validate that the target databases match the desired state defined in your metadata.
+- **Regular Validation**: Periodically verify that target databases match the desired state outlined in your metadata.
 
 ## Understanding the QuenchSlots
 Quenching a template happens as a series of ordered events. Each "slot" must complete successfully before we move to the next except as noted
 * Validate the baseline version if a script is provided in the template definition. 
 * Apply any `Before` [[Migration scripts]] which are located in `MigrationScripts\Before` under each template. 
-* Apply any `Object' scripts which are location in the following folders under each template. Object scripts are always applied and Quench will loop through them to resolve dependencies if possible.
+* Apply any `Object` scripts which are location in the following folders under each template. Object scripts are always applied and Quench will loop through them to resolve dependencies if possible.
   - Schemas
   - DataTypes
   - FullTextCatalogs
@@ -54,15 +49,15 @@ Quenching a template happens as a series of ordered events. Each "slot" must com
   - Procedures
   - Triggers
   - DDLTriggers
-* Validate the existing table structures against the table json files and [apply needed updates](#the-table-quench-process)
+* Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process)
 * Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply
 * Apply any table data scripts which are located in the `TableData` Folder under each template. 
 * Apply any `After` Migration scripts which are located in `MigrationScripts\After` under each template. 
 * Stamp the template version if a script is provided in the template
 
 ## The Table Quench Process
-Quenching tables is accomplished via a stored procedure `SchemaSmith.TableQuench` that we add to each database during the quenching process. This procedure is provided with the json definition for all tables in the product as a template and performs a step by step automated process to reshape them if needed. We cannot automate 100% of every possible change but we do the bulk of the heavy lifting here and provide the migration scripts for the edge cases and things you need to perform beyond this automation. The following are the steps for quenching tables:
-* Parse the json definitions into temp tables
+Quenching tables is accomplished via a stored procedure `SchemaSmith.TableQuench` that we add to each database during the quenching process. This procedure is provided with the JSON definition for all tables in the product as a template and performs a step by step automated process to reshape them if needed. We cannot automate 100% of every possible change but we do the bulk of the heavy lifting here and provide the migration scripts for the edge cases and things you need to perform beyond this automation. The following are the steps for quenching tables:
+* Parse the JSON definitions into temp tables
 * Turn off Temporal Tracking for tables no longer defined temporal
 * Collect table level extended properties related to the quench process. Each table is "owned" by a product which is tracked via the extended property `ProductName`
 * Validate Table Ownership. We will error if this product definition conflicts with a table already "owned" by another product.
