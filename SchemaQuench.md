@@ -39,6 +39,27 @@ Follow these steps to get started with SchemaQuench:
 - **Environment Segregation**: Use different configurations for development, staging, and production to prevent accidental deployments.
 - **Regular Validation**: Periodically validate that the target databases match the desired state defined in your metadata.
 
+## Understanding the QuenchSlots
+Quenching a template happens as a series of ordered events. Each "slot" must complete successfully before we move to the next except as noted
+* Validate the baseline version if a script is provided in the template definition. 
+* Apply any `Before` [[Migration scripts]] which are located in `MigrationScripts\Before` under each template. 
+* Apply any `Object' scripts which are location in the following folders under each template. Object scripts are always applied and Quench will loop through them to resolve dependencies if possible.
+  - Schemas
+  - DataTypes
+  - FullTextCatalogs
+  - FullTextStopLists
+  - XMLSchemaCollections
+  - Functions
+  - Views
+  - Procedures
+  - Triggers
+  - DDLTriggers
+* Validate the existing table structures against the table json files and apply needed updates
+* Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply
+* Apply any table data scripts which are located in the `TableData` Folder under each template. 
+* Apply any `After` Migration scripts which are located in `MigrationScripts\After` under each template. 
+* Stamp the template version if a script is provided in the template
+
 ## Additional Resources
 
 - **[[SchemaQuench Walkthrough]]**: A step-by-step guide for quenching the sample product.
