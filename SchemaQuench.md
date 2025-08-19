@@ -38,7 +38,7 @@ graph LR
 Quenching a template happens as a series of ordered events. Each "slot" must complete successfully before we move to the next except as noted
 * Validate the baseline version if a script is provided in the template definition. 
 * Apply any `Before` [[Migration scripts]] which are located in `MigrationScripts\Before` under each template. 
-* Apply any `Object` scripts which are location in the following folders under each template. Object scripts are always applied and Quench will loop through them to resolve dependencies if possible.
+* Apply any `Object` scripts which are located in the following folders under each template: 
   - Schemas
   - DataTypes
   - FullTextCatalogs
@@ -49,6 +49,8 @@ Quenching a template happens as a series of ordered events. Each "slot" must com
   - Procedures
   - Triggers
   - DDLTriggers
+
+_Object scripts are always applied and Quench will loop through them to resolve dependencies if possible._
 * Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process)
 * Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply
 * Apply any table data scripts which are located in the `TableData` Folder under each template. 
@@ -56,7 +58,10 @@ Quenching a template happens as a series of ordered events. Each "slot" must com
 * Stamp the template version if a script is provided in the template
 
 ## The Table Quench Process
-Quenching tables is accomplished via a stored procedure `SchemaSmith.TableQuench` that we add to each database during the quenching process. This procedure is provided with the JSON definition for all tables in the product as a template and performs a step by step automated process to reshape them if needed. We cannot automate 100% of every possible change but we do the bulk of the heavy lifting here and provide the migration scripts for the edge cases and things you need to perform beyond this automation. The following are the steps for quenching tables:
+Quenching tables is accomplished via a stored procedure `SchemaSmith.TableQuench` that we add to each database during the quenching process. This procedure is provided with the JSON definition for all tables in the product as a template and performs a step by step automated process to reshape them if needed. We cannot automate 100% of every possible change but we do the bulk of the heavy lifting here and provide the migration scripts for the edge cases and things you need to perform beyond this automation. 
+
+The following are the steps for quenching tables:
+
 * Parse the JSON definitions into temp tables
 * Turn off Temporal Tracking for tables no longer defined temporal
 * Collect table level extended properties related to the quench process. Each table is "owned" by a product which is tracked via the extended property `ProductName`
