@@ -50,7 +50,8 @@ Quenching a template happens as a series of ordered events. Each "slot" must com
   - Triggers
   - DDLTriggers
 
-_Object scripts are always applied and Quench will loop through them to resolve dependencies if possible._
+    _Object scripts are always applied and Quench will loop through them to resolve dependencies if possible._
+
 * Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process)
 * Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply
 * Apply any table data scripts which are located in the `TableData` Folder under each template. 
