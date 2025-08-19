@@ -40,7 +40,7 @@ The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] 
 
 ## What is Exported
 
-The export will be a series of scripts containing the table contents in json form and a MERGE statement generated to insert missing rows. Optionally an update and/or delete section will be included in the MERGE depending on your configuration. We have a special folder in the template definition intended to deploy these script. It supports looping to assist with dependency management though it is certainly faster if you modify script names to order the deployment to account for those. The scripts in the TableData folder under your template will be executed every release and will perform the looping as needed before reporting any scripts that can't be deployed successfully.
+The export will be a series of scripts containing the table contents in json form and a MERGE statement generated to insert missing rows. Optionally an update and/or delete section will be included in the MERGE depending on your configuration. We have a special folder in the template definition intended to deploy these scripts. It supports looping to assist with dependency management though it is certainly faster if you modify script names to order the deployment to account for those. The scripts in the TableData folder under your template will be executed every release and will perform the looping as needed before reporting any scripts that can't be deployed successfully.
 
 ## Test Data
 
