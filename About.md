@@ -2,7 +2,7 @@ SchemaSmith was founded by developers with a passion around delivering quality d
 
 Visit us at [SchemaSmith.com](https://www.SchemaSmith.com) or see our [YouTube channel](https://www.youtube.com/@SchemaSmith). 
 
-We have some [demo products](https://github.com/Schema-Smith/SchemaSmithDemos) in a github repository, ready to use with an easy docker setup. And see our [Enterprise demos](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos) for more examples, Enterprise tools documentation, and links to the enterprise demo binaries.
+We have some [demo products](https://github.com/Schema-Smith/SchemaSmithDemos) in a github repository, ready to use with an easy docker setup. See our [Enterprise demos](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos) for more examples, Enterprise tools documentation, and links to the enterprise demo binaries.
 
 ### Contact us via email
 - For support and "how to" questions: Support@SchemaSmith.com
