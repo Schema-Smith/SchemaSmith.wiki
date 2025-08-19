@@ -38,7 +38,7 @@ graph LR
 Quenching a template happens as a series of ordered events. Each "slot" must complete successfully before we move to the next except as noted
 * Validate the baseline version if a script is provided in the template definition. 
 * Apply any `Before` [[Migration scripts]] which are located in `MigrationScripts\Before` under each template. 
-* Apply any `Object` scripts which are located in the following folders under each template: 
+* Apply any `Object` scripts which are located in the following folders under each template (_Object scripts are always applied and Quench will loop through them to resolve dependencies if possible_): 
   - Schemas
   - DataTypes
   - FullTextCatalogs
@@ -49,9 +49,6 @@ Quenching a template happens as a series of ordered events. Each "slot" must com
   - Procedures
   - Triggers
   - DDLTriggers
-
-    _Object scripts are always applied and Quench will loop through them to resolve dependencies if possible._
-
 * Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process)
 * Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply
 * Apply any table data scripts which are located in the `TableData` Folder under each template. 
