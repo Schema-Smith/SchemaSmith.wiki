@@ -34,7 +34,7 @@ graph LR
 - **Environment Segregation**: Use different configurations for development, staging, and production to prevent accidental deployments.
 - **Regular Validation**: Periodically verify that target databases match the desired state outlined in your metadata.
 
-## Forge Deeper with an example
+## Forge Deeper With An Example
 
 Say you are widening a column from `VARCHAR(5)` to `VARCHAR(10)`.  On the surface, that is a simple alter table script, however what if that column participates in:
 
