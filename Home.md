@@ -8,11 +8,11 @@ SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL S
 ## Why SchemaSmithy?
 
 Instead of fragile migration scripts and guesswork, SchemaSmithy gives you:
-
-- Schema-as-code clarity with editable metadata.
-- Git-friendly workflows and full version control.
-- DevOps-ready deployments for CI/CD.
-- Domain modeling that maps cleanly to product ownership.
+- Schema as code - Clear and concise metadata ready for source control and devops
+- Extract your existing schema and data with easy to use tooling
+- Most table changes require no scripting
+- Run once to update your server rather than one DB at a time
+- Define databases via templates similar to OO principles
 
 ---
 
@@ -41,7 +41,10 @@ Contrast that with traditional migrations, which require manually piecing togeth
 
 Use SchemaSmithy to:
 
+- Get control of your schema through Git-friendly workflows and full version control.
 - Easily model multiple applications or teams in a single server.
+- Create DevOps-ready deployments for CI/CD.
+- Discover schema-as-code clarity with editable metadata.
 - Keep each domain isolated in its own metadata repository.
 - Deploy different products at their own cadence depending on their rate of change.
 
