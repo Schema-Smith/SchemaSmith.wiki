@@ -27,7 +27,7 @@ The `Test Product` has multiple templates defined:
 ## Properties defined
 | Property | Description |
 | :--- | ---- |
-| Name | The name of the template is referenced by the `TemplateOrder` in the [[product.json|Product]].|
+| Name | The name of the template is referenced by the `TemplateOrder` in the [[Product]].|
 | DatabaseIdentificationScript | A result set containing the names of every database that is of `this type`.|
 | VersionStampScript | This script is run last when updating a database of `this type`.  Whatever is in this script block will be executed as a non query (ie, like an insert/update script). |
 | UpdateFillFactor | Whether index fill factors should be updated within this template. Default true. |
