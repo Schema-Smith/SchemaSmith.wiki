@@ -34,6 +34,6 @@ The `Test Product` has multiple templates defined:
 | BaselineValidationScript | Optional script to ensure that your template has a proper baseline version.  It can be any sql needed to validate that your template is currently at a valid baseline version as long as the result is a scalar true or false value (BIT). This can help prevent accidentally applying an old version and creating an outage. |
 
 > [!IMPORTANT]
-> If there is a high amount of drift within your databases with index fill factors, you may elect to fix this over time instead of paying for all the index recreations at one time.  An alternative is the judicial use of incremental releases targeting a few objects per release cycle.   
+> If there is a high amount of drift within your databases with index fill factors, you may elect to fix this over time instead of paying for all the index updates at one time.  An alternative is the judicial use of incremental releases targeting a few objects per release cycle.   
 
 With the proper definition of templates, you can enable some powerful patterns like the `Multi-Tenant Database Registry`. 
