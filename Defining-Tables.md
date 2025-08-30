@@ -239,4 +239,4 @@ Sample from the [AdventureWorks Person.Person](https://github.com/Schema-Smith/S
 If you do not require a property, for example, table compression, simply do not include it in the definition.  In most cases, as long it is not something that is required (like name), you can reasonably expect it to default as you would think.  If there is any doubt, you can always look at the [update logic](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/Schema/Scripts/SchemaSmith.TableQuench.sql).  
 
 ## Renaming Tables and/or Columns
-Both tables and columns support an optional property of OldName which will be used to rename the table or column when the current name doesn't yet exist and the old name is still present.
+Both tables and columns support an optional property of `OldName` which will be used to rename the table or column when the current name doesn't yet exist and the old name is still present.
