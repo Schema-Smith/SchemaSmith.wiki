@@ -36,7 +36,7 @@ Follow these steps to get started with DataTongs:
 2. **Run DataTongs**: Execute DataTongs from the command line and tongs will begin the casting process.
 3. **Test and Deploy**: Test the scripts and then include them in the TableData folder under your template to make them part of your state based deployment process.
 
-The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `DataTongs`.
+The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `DataTongs`. You can also use [[Command Line Options]] to specify log location or an alternate config file.
 
 ## What is Exported
 
