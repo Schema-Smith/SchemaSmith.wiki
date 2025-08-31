@@ -46,7 +46,7 @@ Follow these steps to get started with SchemaTongs:
 2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  
 3. **Shape your metadata**: Move on to editing your metadata files using your favorite text editor.
 
-The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`.
+The same concepts for how to override [[appSettings.json]] for [[SchemaQuench]] apply to `SchemaTongs`. You can also use [[Command Line Options]] to specify log location or an alternate config file.
 
 ## What is exported
 
