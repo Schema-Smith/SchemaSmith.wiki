@@ -41,6 +41,7 @@ Follow these steps to get started with SchemaTongs:
 |ShouldCast:StopLists            | Indicates whether Full Text Stop Lists should be included in the current export. Defaults to true. |
 |ShouldCast:DDLTriggers          | Indicates whether Database DDL Triggers should be included in the current export. Defaults to true. |
 |ShouldCast:XMLSchemaCollections | Indicates whether XML Schema Collections should be included in the current export. Defaults to true. |
+|ShouldCast:ObjectList           | A comma or semicolon delimited list of object names you wish to include in the current export. Leave blank for all. |
 
 2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  
 3. **Shape your metadata**: Move on to editing your metadata files using your favorite text editor.
