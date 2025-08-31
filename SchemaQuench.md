@@ -25,6 +25,8 @@ graph LR
 1. **Configure Settings**: Set up `appSettings.json` to include connection details, target server, and additional configurations.
 1. **Run SchemaQuench**: Execute SchemaQuench from the command line to apply metadata to the target server.
 
+You can use [[Command Line Options]] to specify log location or an alternate config file.
+
 > [!TIP]
 > Start with a small subset of database objects. As you grow in confidence, gradually expand—ensuring each step is manageable and verifiable.
 
