@@ -25,6 +25,8 @@ Quenching tables is accomplished via a stored procedure `SchemaSmith.TableQuench
 The following are the steps for quenching tables:
 
 * Parse the JSON definitions into temp tables
+* Handle Table Renames
+* Handle Column Renames
 * Turn off Temporal Tracking for tables no longer defined temporal
 * Collect table level extended properties related to the quench process. Each table is "owned" by a product which is tracked via the extended property `ProductName`
 * Validate Table Ownership. We will error if this product definition conflicts with a table already "owned" by another product.
