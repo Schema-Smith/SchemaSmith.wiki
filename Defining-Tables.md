@@ -238,5 +238,8 @@ Sample from the [AdventureWorks Person.Person](https://github.com/Schema-Smith/S
 
 If you do not require a property, for example, table compression, simply do not include it in the definition.  In most cases, as long it is not something that is required (like name), you can reasonably expect it to default as you would think.  If there is any doubt, you can always look at the [update logic](https://github.com/Schema-Smith/SchemaSmithyFree/blob/main/Schema/Scripts/SchemaSmith.TableQuench.sql).  
 
-## Renaming Tables and/or Columns
-Both tables and columns support an optional property of `OldName` which will be used to rename the table or column when the current name doesn't yet exist and the old name is still present.
+## Renaming Tables 
+To rename a table, first, rename your table json file to match your new name.  Within the metadata file add a property named `OldName` with the current name.  Finally, change the `Name` property to be your new name.  SchemaQuench will use this to rename the table when the current name does not yet exist and the old name is still present.  After the rename has occurred in all of your environments, you can safely remove the `OldName` property.
+
+## Renaming Columns
+Similar to renaming a table, add an `OldName` property with the current column name.  Change the `Name` property to your new column name.    After SchemaQuench has run in all of your environments and the rename has been rolled out, you can safely remove the `OldName` property.
