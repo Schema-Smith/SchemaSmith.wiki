@@ -11,7 +11,7 @@ SchemaSmithy is a suite of opinionated, metadata-driven tools that treat **SQL S
 Widening a column requires any check constraint, index, or foreign key containing that column to be dropped before it can be modified. Then you have to put it all back on. SchemaQuench can handle all of that for you. You widen the column in the table's json, SchemaQuench handles the dependencies.
 
 #### Schema as code
-True state-based database migrations. Your [[metadata]] repository defines the exact end state of your server at each release. This means your SQL Server schema is always in sync with your source control. You gain full traceability, the ability to diff per-object changes between builds, and gain a clear history of what changed, when and why.
+True state-based database migrations. Your metadata [repository](./Examining-The-Product-Repository-Structure) defines the exact end state of your server at each release. This means your SQL Server schema is always in sync with your source control. You gain full traceability, the ability to diff per-object changes between builds, and gain a clear history of what changed, when and why.
 
 #### Easily [Extract Your Schema](./Getting-started)
 Use SchemaTongs to connect to a SQL Server database and it will extract your metadata representing the current state of that database: tables, procedures, views, etc. This metadata becomes the raw material that feeds into the SchemaSmith toolchain for shaping and deploying your desired state across environments.
