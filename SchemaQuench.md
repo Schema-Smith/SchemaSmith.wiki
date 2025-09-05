@@ -47,6 +47,10 @@ Say you are widening a column from `VARCHAR(5)` to `VARCHAR(10)`.  On the surfac
 
 In that case, you have to drop those constructs, make your change and then put them back on.  That is a lot of bookkeeping for a simple change.  Why bother?  SchemaQuench can handle all of that for you.  You widen the column in the table's json, SchemaQuench handles the dependencies.  For more details about the quenching process see [[Forge Deeper with SchemaQuench]].
 
+> [!NOTE]
+> We now support renaming tables and columns.  See [[Defining Tables]] for more details.
+
+
 ## Additional Resources
 
 - **[[SchemaQuench Walkthrough]]**: A step-by-step guide for quenching the sample product.
