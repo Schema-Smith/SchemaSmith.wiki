@@ -1,6 +1,6 @@
 # Supported Command Line Options
 
-We support some basic command line options across all the tools. The switches can be prefixed with `-`, `--`, or `/` and are not case sensitive.
+We support some basic command line options across all the tools. The switches can be prefixed with `-`, `--`, or `/` and are not case- sensitive.
 
 * `--Version` - Output the tool's version to the console and exit. (can also be abbreviated as `v` or `ver`)
 * `--Help` - Output the command line help to see available options. (can also be abbreviated as `h` or `?`)
