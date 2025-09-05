@@ -13,7 +13,7 @@ Widening a column requires any check constraint, index, or foreign key containin
 #### Schema as code
 True state-based database migrations. Your [[metadata]] repository defines the exact end state of your server at each release. This means your SQL Server schema is always in sync with your source control. You gain full traceability, the ability to diff per-object changes between builds, and gain a clear history of what changed, when and why.
 
-#### Easily [Extract Your Schema](/Getting-started)
+#### Easily [Extract Your Schema](./Getting-started)
 Use SchemaTongs to connect to a SQL Server database and it will extract your metadata representing the current state of that database: tables, procedures, views, etc. This metadata becomes the raw material that feeds into the SchemaSmith toolchain for shaping and deploying your desired state across environments.
 
 #### Database [Templates](./Template)
