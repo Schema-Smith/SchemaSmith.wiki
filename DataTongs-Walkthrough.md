@@ -1,4 +1,4 @@
-This guide provides a walkthrough for using DataTongs to extract existing table data into scripts suitable for source control, allowing modifications to be made. The primary use case for these is the deployment of seed or lookup data for each release, but it can also be useful for generating scripts that to deploy needed test data for your CI.
+This guide provides a walkthrough for using [[DataTongs]] to extract existing table data into scripts suitable for source control, allowing modifications to be made. The primary use case for these is the deployment of seed or lookup data for each release, but it can also be useful for generating scripts that to deploy needed test data for your CI.
 
 ### Prerequisites
 
