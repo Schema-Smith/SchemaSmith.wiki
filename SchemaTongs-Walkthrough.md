@@ -1,4 +1,4 @@
-## Using SchemaTongs
+## Using [[SchemaTongs]]
 
 This guide provides a walkthrough for using SchemaTongs to extract an existing database schema into a repository suitable for source control, allowing modifications to be made.
 
