@@ -1,4 +1,4 @@
-## Using SchemaQuench
+## Using [[SchemaQuench]]
 
 This guide continues the [walkthrough](./SchemaTongs-Walkthrough) started with `SchemaTongs` and assumes you already have the [extracted repository](https://schemasmith.com/images/wiki/schematongs/TestProduct.zip).
 
