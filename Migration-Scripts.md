@@ -4,7 +4,7 @@ Migration scripts provide a way to make those types of changes both before and a
 
 Migration scripts run in one of two `slots`: `before` or `after` the template is updated.
 
-The typical use of a `before` migration script would be to fix data prior to making a structure change (ie, the nullability change without a default mentioned above).
+The typical use of a `before` migration script would be to fix data before making a structure change (i.e., the nullability change without a default mentioned above).
 
 Most migration scripts will be in the `after` slot to update or fix data making use of the new schema, introduce new seed data, etc.
 
