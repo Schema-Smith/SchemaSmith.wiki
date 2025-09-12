@@ -1,24 +1,27 @@
 ## Understanding the QuenchSlots
-Quenching a template happens as a series of ordered events. Each "slot" must complete successfully before we move to the next except as noted below.
-
-* Validate the baseline version if a script is provided in the template definition. 
-* Apply any `Before` [[Migration scripts]] which are located in `MigrationScripts\Before` under each template. 
-* Apply any `Object` scripts which are located in the following folders under each template (_Object scripts are always applied and Quench will loop through them to resolve dependencies if possible_): 
-  - Schemas
-  - DataTypes
-  - FullTextCatalogs
-  - FullTextStopLists
-  - XMLSchemaCollections
-  - Functions
-  - Views
-  - Procedures
-  - Triggers
-  - DDLTriggers
-* Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process).
-* Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply.
-* Apply any table data scripts which are located in the `TableData` Folder under each template. 
-* Apply any `After` Migration scripts which are located in `MigrationScripts\After` under each template. 
-* Stamp the template version if a script is provided in the template.
+Quenching a product happens as a series of ordered events. Each "slot" must complete successfully before we move to the next except as noted
+* Validate the server when a Product validation script is provided
+* Validate the server baseline version when a Product level script is provided
+* Quench the templates based on the Template Order defined in the Product
+  - Validate the baseline version if a script is provided in the template definition. 
+  - Apply any `Before` [[Migration scripts]] which are located in `MigrationScripts\Before` under each template. 
+  - Apply any `Object` scripts which are located in the following folders under each template (_Object scripts are always applied and Quench will loop through them to resolve dependencies if possible_): 
+    - Schemas
+    - DataTypes
+    - FullTextCatalogs
+    - FullTextStopLists
+    - XMLSchemaCollections
+    - Functions
+    - Views
+    - Procedures
+    - Triggers
+    - DDLTriggers
+  - Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process).
+  - Apply any remaining object scripts that failed to apply before the table changes. We look again to resolve dependencies and finally report errors if any scripts failed to apply.
+  - Apply any table data scripts which are located in the `TableData` Folder under each template. 
+  - Apply any `After` Migration scripts which are located in `MigrationScripts\After` under each template. 
+  - Stamp the template version if a script is provided in the template.
+* Stamp product version
 
 ## The Table Quench Process
 Quenching tables is achieved via a stored procedure `SchemaSmith.TableQuench` that we add to each database during the quenching process. This procedure is provided with the JSON definition for all tables in the product as a template and performs a step-by-step automated process to reshape them if needed. We cannot automate 100% of every possible change, but we do the bulk of the heavy lifting here and provide the migration scripts concept for edge cases and things you need to perform beyond this automation. 
