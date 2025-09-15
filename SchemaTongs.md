@@ -41,6 +41,7 @@ Follow these steps to get started with SchemaTongs:
 |ShouldCast:StopLists            | Indicates whether Full Text Stop Lists should be included in the current export. Defaults to true. |
 |ShouldCast:DDLTriggers          | Indicates whether Database DDL Triggers should be included in the current export. Defaults to true. |
 |ShouldCast:XMLSchemaCollections | Indicates whether XML Schema Collections should be included in the current export. Defaults to true. |
+|ShouldCast:ScriptDynamicDependencyRemovalForFunctions | Indicates whether each scripted function should include code to dynamically remove any computed column, constraint, and indexes dependend on the function before updating it. The table update will restore them for any tables managed in the product. Depending on your environment and the impact of this you might choose to handle such dependencies in another way. This option defaults to false. |
 |ShouldCast:ObjectList           | A comma or semicolon delimited list of object names you wish to include in the current export. Leave blank for all. |
 
 2. **Run SchemaTongs**: Execute SchemaTongs from the command line and tongs will begin the casting process.  

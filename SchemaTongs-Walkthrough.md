@@ -43,6 +43,7 @@ This example involves two databases both extracted as part of a single test prod
     "StopLists": true,
     "DDLTriggers": true,
     "XMLSchemaCollections": true,
+    "ScriptDynamicDependencyRemovalForFunctions": false,
     "ObjectList": ""
   }
 }
