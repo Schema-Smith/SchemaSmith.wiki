@@ -20,9 +20,14 @@ For triggers, we strongly recommend using a naming convention of `<schame>.<tabl
 > SchemaTongs will follow our recommended naming conventions and the basic folder layout. You are free to rename and group the files it generates for your repository, but keep in mind that the tool will not understand those changes.  Rerunning the tool will recreate the files with the original folder structure and naming again, and you will need to modify the names and locations to update the repository.
 
 ### Folders and subfolders
-We have defined the [folder structure](./Examining-The-Product-Repository-Structure) for each template, divided into the basic object types we support in SchemaTongs and adding the ability to define before and after migration scripts to do any special handling like: data fixup prior to adding foreign or unique keys, data fixup after a new column is applied, forcing the creation of dependent objects before the rest of the process runs. Anything that might need to happen outside the main flow of the update either at the beginning or the end of the database update. There is also a folder for data delivery scripts to assist you in the delivery of seed data. 
+We have defined the [folder structure](./Examining-The-Product-Repository-Structure) for each template, divided into the basic object types we support in SchemaTongs and adding the ability to define before and after migration scripts to do any special handling like: 
+- data fixup prior to adding foreign or unique keys
+- data fixup after a new column is applied
+- forcing the creation of dependent objects before the rest of the process runs 
 
-All of these folders support the addition of subfolders to allow grouping objects into domains or any other logical organization that makes it simpler for your development efforts. Even the Tables folder can have subfolders if desired to organize your tables into logical groupings when the model gets complex enough that you want to break it down.
+Anything that might need to happen outside the main flow of the update either at the beginning or the end of the database update. There is also a folder for data delivery scripts to help you in the delivery of seed data. 
+
+All of these folders support the addition of subfolders to allow grouping objects into domains or any other logical organization that simplifies your development efforts. Even the Tables folder can have subfolders to organize your tables into logical groupings when the model gets complex enough that you want to break it down.
 
 ## Source Control 
 ### With the [[product]] defined, it is time to get it under source control
