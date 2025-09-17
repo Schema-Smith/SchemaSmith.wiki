@@ -6,7 +6,7 @@ See the [[SchemaTongs Walkthrough]] to help you get started with the tool.
 * Assess the impact of the changes. You may need to modify code for views or stored procedures in some way to account for environmental differences. Synonyms can be helpful if you have inconsistent naming conventions across servers.
 * Consider the time to add or modify indexes and other potentially long running impacts. Consider data cleanup for missing unique indexes or foreign key constraints to ensure the data is in a safe state to apply them. You may need to roll out this new process in "layers" or digestible pieces if the time to apply the changes will exceed allowable maintenance windows.
 * Add any needed [[migration scripts]] to validate the data cleanup and perform a final cleaning at the time of update to deal with any bad data that might have been introduced between a manual cleanup and the eventual application of the missing constraints or indexes.
-* The end goal is to repair and eliminate drift but you do not craft a sword with a single hammer blow. If you attempt to rush a complicated forge you might snap the metal and ruin the whole piece. Starting small and adding new objects over time is a good practice.  The entire database does not have to be fixed in one pass.
+* The end goal is to repair and eliminate drift, but you do not craft a sword with a single hammer blow. If you attempt to rush a complicated forge, you might snap the metal and ruin the whole piece. Starting small and adding new objects over time is a good practice.  The entire database does not have to be fixed in one pass.
 * The goal should be that each type of database becomes a template and all databases of that template will be brought into alignment.
 
 ### Best Practices
