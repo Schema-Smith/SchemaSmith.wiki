@@ -30,8 +30,8 @@ Follow these steps to get started with DataTongs:
 | OutputPath             | The path to write the generated scripts. |
 | Tables                 | Key value pairs of schema.table and the list of columns to match. Normally the PK or another unique index. |
 | TableFilters           | Key value pairs of schema.table and the optional filter clause for selecting and/or deleting data. |
-| ShouldCast:MergeUpdate | Indicates whether generated MERGE statement should update modified values. Defaults to true. |
-| ShouldCast:MergeDelete | Indicates whether generated MERGE statement should delete rows not provided. Defaults to true. |
+| ShouldCast:MergeUpdate | Indicates whether the generated MERGE statement should update modified values. Defaults to true. |
+| ShouldCast:MergeDelete | Indicates whether the generated MERGE statement should delete rows not provided. Defaults to true. |
 
 2. **Run DataTongs**: Execute DataTongs from the command line and tongs will begin the casting process.
 3. **Test and Deploy**: Test the scripts and then include them in the TableData folder under your template to make them part of your state based deployment process.
