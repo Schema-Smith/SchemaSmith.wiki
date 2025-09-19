@@ -9,7 +9,7 @@ For this example I am using the AdventureWorks database populated with the test 
 ![SSMS Screenshot](https://SchemaSmith.com/images/wiki/datatongs/ssms-1.png)
 
 ### Initial Setup
-[Install DataTongs](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest) and configure the `AppSettings.json` file with the server, login details, and the first database to extract. Specify the directory for the new product and the names for the Product and Template. Renaming a template later is possible but cumbersome, as it affects both the template file and folder, as well as the product file. Below is an example of the edited `AppSettings.json`:
+[Install DataTongs](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest) and configure the `AppSettings.json` file with the server, login details, and the first database to extract data from. Specify the directory for the new product and the names for the Product and Template. Renaming a template later is possible but cumbersome, as it affects both the template file and folder, as well as the product file. Below is an example of the edited `AppSettings.json`:
 
 ```json
 {
