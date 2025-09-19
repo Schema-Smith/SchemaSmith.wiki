@@ -40,7 +40,7 @@ For this example I am using the AdventureWorks database populated with the test 
 ```
 The `Tables` section is where you provide the list of tables to extract data from and the key columns that will be used to order the data and also match it for updating in the generated MERGE script.
 
-The `TableFilters` section allows you to optionally provide a table name and filter expression (used in a WHERE clause) that will filter the data extracted and will also be used if you opt to include the DELETE section in the merge script. Those entries would be shaped like the section before with the table name as the key and the filter expression as the value.
+The `TableFilters` section allows you to optionally provide a table name and filter expression, used in a WHERE clause, that will filter the data extracted and will also be used if you opt to include the DELETE section in the merge script. Those entries should be shaped like the section before with the table name as the key and the filter expression as the value.
 
 The `ShouldCast` section is where you define whether your MERGE scripts will also update and/or delete data. The MERGE will always include the section to insert missing rows.
 
