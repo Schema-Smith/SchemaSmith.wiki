@@ -58,7 +58,7 @@ The progress log will contain the same text as the console window and gets backe
 
 ![Log files](https://SchemaSmith.com/images/wiki/datatongs/log-files.png)
 
-### After Extraction
+### After Casting
 
 The tool will output scripts for the table(s) specified in the `AppSettings.json` to the folder you specified in `OutputPath` like this:
 
