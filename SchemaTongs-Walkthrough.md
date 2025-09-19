@@ -42,7 +42,8 @@ This example involves two databases both extracted as part of a single test prod
     "Catalogs": true,
     "StopLists": true,
     "DDLTriggers": true,
-    "XMLSchemaCollections": true
+    "XMLSchemaCollections": true,
+    "ObjectList": ""
   }
 }
 ```
@@ -52,6 +53,8 @@ The `ShouldCast` section allows customization to include or exclude specific obj
 In scenarios with multiple production servers experiencing schema drift, one strategy may be to extract each database from each environment, one by one, into separate folders.  You can then compare differences among environments using a comparison tool to help decide what the final "gold" copy of the schema should be. This is important to examine prior to rolling out an upgrade using SchemaQuence as it will update every object every time and unplanned changes can have unexpected consequences when you are first bringing your environments into alignment.
 
 If the specified product folder doesn’t exist then SchemaTongs will create it as part of the extraction. The tool will create a basic Product.json file the first time you extract to a given location. Subsequent runs will update the file to add the new template if it doesn’t exist but won’t overwrite any other changes you might have made to the file.
+
+When specified `ObjectList` is a comma delimited list of objects to include across all the types you have enabled. If this is blank then all objects will be included for the enabled types.
 
 ### Running SchemaTongs
 
