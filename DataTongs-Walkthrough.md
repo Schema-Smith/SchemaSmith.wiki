@@ -130,6 +130,7 @@ SET IDENTITY_INSERT [Production].[Location] OFF;
 
 ### Deploying the Data
 
-For seed and lookup data that you want to include in the deployment so it stays up to date, you simply need to put the scripts into the TableData folder under the appropriate `template` in your product repository. [[SchemaQuench]] will automatically run those scripts every time and loop if needed to handle dependencies. You can control execution order by renaming the scripts for efficiency if needed.
+For any data that you want to include in a deployment, place the scripts into the TableData folder under the appropriate template in your product repository. SchemaQuench will automatically run those scripts every time and loop if needed to handle dependencies. You can
+control execution order by renaming the scripts for efficiency if needed.
 
 ![Deployment folder](https://SchemaSmith.com/images/wiki/datatongs/deploy-filesystem-1.png)
