@@ -17,7 +17,8 @@ Quenching a product happens as a series of ordered events. Each "slot" must comp
   - Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process).
   - Apply any remaining `Object` scripts that failed to apply before the table changes plus any `AfterTablesObject` scripts. We loop again to resolve dependencies and finally report errors if any scripts failed to apply.
     - Triggers
-    - DDLTriggers  - Apply any table data scripts which are located in the `TableData` Folder under each template. 
+    - DDLTriggers
+  - Apply any table data scripts which are located in the `TableData` Folder under each template. 
   - Apply any `After` Migration scripts which are located in `MigrationScripts\After` under each template. 
   - Stamp the template version if a script is provided in the template.
 * Stamp product version
