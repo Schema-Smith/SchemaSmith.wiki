@@ -14,8 +14,6 @@ Quenching a product happens as a series of ordered events. Each "slot" must comp
     - Functions
     - Views
     - Procedures
-    - Triggers
-    - DDLTriggers
   - Validate the existing table structures against the table JSON files and [apply needed updates](#the-table-quench-process).
   - Apply any remaining `Object` scripts that failed to apply before the table changes plus any `AfterTablesObject` scripts. We loop again to resolve dependencies and finally report errors if any scripts failed to apply.
     - Triggers
