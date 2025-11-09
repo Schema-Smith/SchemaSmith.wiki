@@ -72,7 +72,7 @@ The tool will output progress to the console window. You should see something li
 2025-06-09 14:38:46,769 - [TestMain]       Detect Default Changes
 ...
 2025-06-09 14:38:47,625 - [TestSecondary]   Quenching object scripts
-2025-06-09 14:38:47,625 - [TestSecondary]     Quenching /Users/robertrehberg/src/TestProduct/Templates/TestSecondary/Procedures/dbo.MyProcedure.sql
+2025-06-09 14:38:47,625 - [TestSecondary]     Quenching /Users/forgebarrett/src/TestProduct/Templates/TestSecondary/Procedures/dbo.MyProcedure.sql
 2025-06-09 14:38:47,626 - [TestSecondary]   Quenching tables
 ...
 2025-06-09 14:38:47,714 - [TestSecondary] Successfully Quenched
