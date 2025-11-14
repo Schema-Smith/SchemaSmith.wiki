@@ -6,7 +6,7 @@ To begin, ensure access to a running Microsoft SQL Server with an existing datab
 
 For this example I am using the AdventureWorks database populated with the test data supplied by Microsoft.
 
-![SSMS Screenshot](https://SchemaSmith.com/images/wiki/datatongs/ssms-1.png)
+![SSMS Screenshot](https://SchemaSmith.com/images/wiki/mssql/datatongs/ssms-1.png)
 
 ### Initial Setup
 [Install DataTongs](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest) and configure the `AppSettings.json` file with the server, login details, and the first database to extract data from. Specify the directory for the new product and the names for the Product and Template. Renaming a template later is possible but cumbersome, as it affects both the template file and folder, as well as the product file. Below is an example of the edited `AppSettings.json`:
@@ -50,19 +50,19 @@ This is a console application so it is recommended that you run from a command p
 
 The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. A successful run should look something like this with more detail depending on how many tables you configured for extraction.
 
-![Console output example](https://SchemaSmith.com/images/wiki/datatongs/console-output-1.png)
+![Console output example](https://SchemaSmith.com/images/wiki/mssql/datatongs/console-output-1.png)
 
 ### Log Output
 
 The progress log will contain the same text as the console window and gets backed up to a numbered folder between runs, if possible, in case you need to refer back to a prior run. Error messages will go into the errors log.  The files and backup folders are produced in the folder containing DataTongs.
 
-![Log files](https://SchemaSmith.com/images/wiki/datatongs/log-files.png)
+![Log files](https://SchemaSmith.com/images/wiki/mssql/datatongs/log-files.png)
 
 ### After Casting
 
 The tool will output scripts for the table(s) specified in the `AppSettings.json` to the folder you specified in `OutputPath` like this:
 
-![Script output example](https://SchemaSmith.com/images/wiki/datatongs/extract-filesystem-1.png)
+![Script output example](https://SchemaSmith.com/images/wiki/mssql/datatongs/extract-filesystem-1.png)
 
 An example merge script would look like this:
 
@@ -133,4 +133,4 @@ SET IDENTITY_INSERT [Production].[Location] OFF;
 For any data that you want to include in a deployment, place the scripts into the TableData folder under the appropriate template in your product repository. SchemaQuench will automatically run those scripts every time and loop if needed to handle dependencies. You can
 control execution order by renaming the scripts for efficiency if needed.
 
-![Deployment folder](https://SchemaSmith.com/images/wiki/datatongs/deploy-filesystem-1.png)
+![Deployment folder](https://SchemaSmith.com/images/wiki/mssql/datatongs/deploy-filesystem-1.png)
