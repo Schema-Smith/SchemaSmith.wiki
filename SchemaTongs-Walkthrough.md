@@ -8,9 +8,9 @@ To begin, ensure access to a running Microsoft SQL Server with an existing datab
 
 This example involves two databases both extracted as part of a single test product.
 
-[Test Product Creation Script](https://SchemaSmith.com/images/wiki/schematongs/create-test-product.sql)
+[Test Product Creation Script](https://SchemaSmith.com/images/wiki/mssql/schematongs/create-test-product.sql)
 
-![SSMS Screenshot](https://SchemaSmith.com/images/wiki/schematongs/ssms-1.png)
+![SSMS Screenshot](https://SchemaSmith.com/images/wiki/mssql/schematongs/ssms-1.png)
 
 ### Initial Setup
 
@@ -63,19 +63,19 @@ This is a console application so it is recommended that you run from a command p
 
 The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. A successful run should look something like this with more detail depending on how many objects exist in your database.
 
-![Console output example](https://SchemaSmith.com/images/wiki/schematongs/console-output-1.png)
+![Console output example](https://SchemaSmith.com/images/wiki/mssql/schematongs/console-output-1.png)
 
 ### Log Output
 
 The progress log will contain the same text as the console window and gets backed up to a numbered folder between runs, if possible, in case you need to refer back to a prior run. Error messages will go into the errors log.  The files and backup folders are produced in the folder containing SchemaTongs.
 
-![Log files](https://SchemaSmith.com/images/wiki/schematongs/log-files.png)
+![Log files](https://SchemaSmith.com/images/wiki/mssql/schematongs/log-files.png)
 
 ### First Extraction
 
 After the first run, you should have a `Product.json` file and a folder structure like this:
 
-![First extraction](https://SchemaSmith.com/images/wiki/schematongs/extract-filesystem-1.png)
+![First extraction](https://SchemaSmith.com/images/wiki/mssql/schematongs/extract-filesystem-1.png)
 
 Many of the folders will be blank if you do not use those types of objects but this is the folder structure that `SchemaQuench` supports. If you want to preserve the folders and your source control does not support empty folders you can put an empty text file, ie. placeholder.txt, in each one to force the structure to be maintained for later use. Either way SchemaQuench will be fine. It will expect either `.json` files (tables, product, and templates) or `.sql` files (for the scripted objects) and anything else will be ignored. Missing folders are also ignored. In this case only Tables, FullTextCatalogs, and FullTextStopLists contain one file each and the rest are empty.
 
@@ -128,7 +128,7 @@ Update the `AppSettings.json` to point to the second database and run `SchemaTon
 
 Now you should have a second template in your product with the same folder structure as the first:
 
-![Second extraction](https://SchemaSmith.com/images/wiki/schematongs/extract-filesystem-2.png)
+![Second extraction](https://SchemaSmith.com/images/wiki/mssql/schematongs/extract-filesystem-2.png)
 
 The Product.json now contains both templates and we assume that the update order is the same as the extraction order though you are free to edit that. It also contains a new script token for the new template which will be used in the DatabaseIdentificationScript.
 
