@@ -61,6 +61,9 @@ Use SchemaSmithy to:
 
 ---
 
+## Supported MSSQL Versions
+We currently support SQL Server 2016 and higher with compatibility level of 130 or higher on the affected databases.
+
 ## Additional Resources
 
 - [[Defining Tables]]
