@@ -63,6 +63,7 @@ Use SchemaSmithy to:
 
 ## Supported MSSQL Versions
 We currently support SQL Server 2016 and higher with compatibility level of 130 or higher on the affected databases.
+NOTE: Data type usage and your own scripts will also need to conform to the version(s) you plan to deploy against
 
 ## Additional Resources
 
