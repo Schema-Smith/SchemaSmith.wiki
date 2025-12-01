@@ -23,7 +23,7 @@ A template is a metadata representation of a database. Conceptually, in object-o
 By defining your product entry point and defining the order your database templates should be updated you can define once and deploy everywhere: automating multi-database updates with a single click.
 
 #### CI/CD Friendly 
-Your metadata repository is all [[SchemaQuench]] requires to apply updates. True XCOPY deployment and a commandline run of SchemaQuench makes automation a breeze.
+Your metadata repository is all [[SchemaQuench]] requires to apply updates. True XCOPY deployment and a commandline run of SchemaQuench makes automation a breeze. Works with what you already use: TeamCity, Azure DevOps, GitHub Actions, Jenkins, Concourse, Octopus Deploy, Harness, and more.
 
 ---
 
