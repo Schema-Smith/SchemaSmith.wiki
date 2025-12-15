@@ -9,7 +9,7 @@ To begin, ensure access to a running Microsoft SQL Server with the test product 
 
 ## Initial Setup
 
-[Install SchemaQuench](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest) and configure the `AppSettings.json` file with the server, login details and the `SchemaPackagePath` pointed to the directory that contains your `Product.json` file.  The file should look something like:
+[Install SchemaQuench](./home#download-the-latest-binaries) and configure the `AppSettings.json` file with the server, login details and the `SchemaPackagePath` pointed to the directory that contains your `Product.json` file.  The file should look something like:
 
 ```json
 {
