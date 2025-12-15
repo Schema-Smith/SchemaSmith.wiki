@@ -80,26 +80,5 @@ NOTE: Data type usage and your own scripts will also need to conform to the vers
 ---
 
 ## Download the latest binaries
-
-| Product | Platform |
-| --- | --- |
-| SchemaTongs | [.Net Core 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaTongs-net9.0.msi) |
-| | [Framework 4.8.1 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaTongs-net481.msi) |
-| | [.Net Core 9.0 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaTongs-net9.0.zip) |
-| | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaTongs-net481.zip) |
-| | `choco install schematongs-dotnetcore9` |
-| | `choco install schematongs-netfx481` |
-| SchemaHammer | **Demo** [.Net Core Windows 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithEnterpriseDemos/releases/latest/download/SchemaHammer-net9.0-windows-Demo.zip) |
-| SchemaQuench | [.Net Core 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaQuench-net9.0.msi) |
-| | [Framework 4.8.1 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaQuench-net481.msi) |
-| | [.Net Core 9.0 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaQuench-net9.0.zip) |
-| | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaQuench-net481.zip) |
-| | `choco install schemaquench-dotnetcore9` |
-| | `choco install schemaquench-netfx481` |
-| DataTongs | [.Net Core 9.0 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupDataTongs-net9.0.msi) |
-| | [Framework 4.8.1 MSI](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupDataTongs-net481.msi) |
-| | [.Net Core 9.0 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/DataTongs-net9.0.zip) |
-| | [Framework 4.8.1 zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/DataTongs-net481.zip) |
-| | `choco install datatongs-dotnetcore9` |
-| | `choco install datatongs-netfx481` |
-
+- [All Tools msi](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SetupSchemaSmithyMSSQL-Community.msi)
+- [All Tools zip](https://github.com/Schema-Smith/SchemaSmithyFree/releases/latest/download/SchemaSmithyMSSQL-Community.zip)
