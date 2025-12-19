@@ -19,18 +19,16 @@ For this example I am using the AdventureWorks database populated with the test 
         "Password": "*****************",
         "Database": "AdventureWorks"
     },
-    "Tables": {
-        "Person.Address": "AddressID",
-        "Person.BusinessEntity": "BusinessEntityID",
-        "Person.BusinessEntityAddress": "BusinessEntityID,AddressID,AddressTypeID",
-        "Person.BusinessEntityContact": "BusinessEntityID,PersonID,ContactTypeID",
-        "Person.EmailAddress": "BusinessEntityID,EmailAddressID",
-        "Person.PersonPhone": "BusinessEntityID,PhoneNumber,PhoneNumberTypeID",
-        "Person.StateProvince": "StateProvinceID",
-        "Production.Location": "LocationID"
-    },
-    "TableFilters": {
-    },
+    "Tables": [ // { "Name": "", "KeyColumns": "", "Filter": "" } // Name and KeyColumns are required
+        { "Name": "Person.Address", "KeyColumns": "AddressID" },
+        { "Name": "Person.BusinessEntity", "KeyColumns": "BusinessEntityID" },
+        { "Name": "Person.BusinessEntityAddress", "KeyColumns": "BusinessEntityID,AddressID,AddressTypeID" },
+        { "Name": "Person.BusinessEntityContact", "KeyColumns": "BusinessEntityID,PersonID,ContactTypeID" },
+        { "Name": "Person.EmailAddress", "KeyColumns": "BusinessEntityID,EmailAddressID" },
+        { "Name": "Person.PersonPhone", "KeyColumns": "BusinessEntityID,PhoneNumber,PhoneNumberTypeID" },
+        { "Name": "Person.StateProvince", "KeyColumns": "StateProvinceID" },
+        { "Name": "Production.Location", "KeyColumns": "LocationID" }
+    ],
     "OutputPath": "C:/Temp/TestData/AdventureWorks",
     "ShouldCast": {
         "MergeUpdate": true,
