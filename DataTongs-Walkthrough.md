@@ -48,7 +48,7 @@ This is a console application so it is recommended that you run from a command p
 
 The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. A successful run should look something like this with more detail depending on how many tables you configured for extraction.
 
-![Console output example](https://SchemaSmith.com/images/wiki/mssql/datatongs/console-output-1.png)
+![Console output example](https://SchemaSmith.com/images/wiki/mssql/datatongs/console-output-1.png?v=2)
 
 ### Log Output
 
@@ -131,4 +131,4 @@ SET IDENTITY_INSERT [Production].[Location] OFF;
 For any data that you want to include in a deployment, place the scripts into the TableData folder under the appropriate template in your product repository. SchemaQuench will automatically run those scripts every time and loop if needed to handle dependencies. You can
 control execution order by renaming the scripts for efficiency if needed.
 
-![Deployment folder](https://SchemaSmith.com/images/wiki/mssql/datatongs/deploy-filesystem-1.png)
+![Deployment folder](https://SchemaSmith.com/images/wiki/mssql/datatongs/deploy-filesystem-1.png?v=2)
