@@ -48,7 +48,7 @@ This is a console application so it is recommended that you run from a command p
 
 The tool will output progress to the console window and also generate log files for progress and an error log with details about any errors encountered. A successful run should look something like this with more detail depending on how many tables you configured for extraction.
 
-![Console output example](https://SchemaSmith.com/images/wiki/mssql/datatongs/console-output-1.png?v=2)
+![Console output example](https://SchemaSmith.com/images/wiki/mssql/datatongs/console-output-1.png?v3)
 
 ### Log Output
 
