@@ -28,7 +28,10 @@ Follow these steps to get started with DataTongs:
 | Source:Password        | The password to authenticate with.  Leave blank to use windows authentication. |
 | Source:Database        | The database to extract from. | 
 | OutputPath             | The path to write the generated scripts. |
-| Tables                 | Key value pairs of schema.table and the list of columns to match. Normally the PK or another unique index. |
+| Tables                 | An array of table objects in the form: `{ "Name": "", "KeyColumns": "", "Filter": "" }` |
+|                        |   **Name** - the schema.table to export data from. This is required for every table. |
+|                        |   **KeyColumns** - the list of columns to match. Normally the PK or another unique index. This is required for every table. |
+|                        |   **Filter** - defines an optional WHERE clause that will be used to filter the exported rows and/or deleting data. |
 | TableFilters           | Key value pairs of schema.table and the optional filter clause for selecting and/or deleting data. |
 | ShouldCast:MergeUpdate | Indicates whether the generated MERGE statement should update modified values. Defaults to true. |
 | ShouldCast:MergeDelete | Indicates whether the generated MERGE statement should delete rows not provided. Defaults to true. |
